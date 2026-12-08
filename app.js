@@ -21,9 +21,65 @@ const joinedClients=new Set();
 function newS(){const f={};for(const k in OPT)f[k]=[];const c={};for(const k in CREW)c[k]=[];return{phase:'lobby',players:['Player 1','Player 2'],set:{rounds:3,inf:false,time:0,guess:'',pen:false,team:false,tc:2},tm:[],f,c,scores:{},corr:{},turn:0,used:[],card:null,endAt:0,left:0}}
 const T=()=>S.set.time||60;
 const pool=()=>GAME_DATABASE.filter(c=>(!S.set.guess||S.set.guess=='Mix'||c.type==S.set.guess)&&['difficulty','decade','language','country'].every(k=>!S.f[k].length||S.f[k].includes(c[k]))&&(!S.f.genre.length||c.genre.some(g=>S.f.genre.includes(g)))&&Object.keys(CREW).every(k=>!S.c[k].length||[].concat(c[k]).some(x=>S.c[k].includes(x))));
-// ===== Audio (Web Audio API, no files) =====
-let AC;const tone=(f,d,t='sine',v=.2,s=0,e=f)=>{if(muted)return;try{AC=AC||new(window.AudioContext||webkitAudioContext)();const o=AC.createOscillator(),g=AC.createGain(),t0=AC.currentTime+s;o.type=t;o.frequency.setValueAtTime(f,t0);o.frequency.exponentialRampToValueAtTime(e,t0+d);g.gain.setValueAtTime(v,t0);g.gain.exponentialRampToValueAtTime(.001,t0+d);o.connect(g);g.connect(AC.destination);o.start(t0);o.stop(t0+d)}catch(e){}};
-const SFX={tick:()=>tone(1200,.05,'square',.08),buzz:()=>tone(220,.28,'sawtooth',.16,0,70),ok:()=>{tone(660,.15,'triangle');tone(880,.3,'triangle',.2,.12)},skip:()=>tone(900,.25,'sine',.12,0,200)};
+// ===== Audio: uploaded hooter.mp3 + synthesized UI sounds =====
+let AC;
+const tone=(f,d,t='sine',v=.2,s=0,e=f)=>{
+ if(muted)return;
+ try{
+  AC=AC||new(window.AudioContext||webkitAudioContext)();
+  if(AC.state==='suspended')AC.resume();
+  const o=AC.createOscillator(),g=AC.createGain(),t0=AC.currentTime+s;
+  o.type=t;o.frequency.setValueAtTime(f,t0);
+  o.frequency.exponentialRampToValueAtTime(e,t0+d);
+  g.gain.setValueAtTime(v,t0);g.gain.exponentialRampToValueAtTime(.001,t0+d);
+  o.connect(g);g.connect(AC.destination);o.start(t0);o.stop(t0+d);
+ }catch(e){console.warn('UI sound failed:',e)}
+};
+
+// Keep hooter.mp3 in the same repository folder as index.html and app.js.
+const hooterAudio=new Audio('./hooter.mp3');
+hooterAudio.preload='auto';
+hooterAudio.setAttribute('playsinline','');
+let hooterUnlocked=false;
+
+// Mobile browsers require audio to be unlocked during a user gesture.
+function unlockHooter(){
+ if(hooterUnlocked)return;
+ const wasMuted=hooterAudio.muted;
+ hooterAudio.muted=true;
+ const attempt=hooterAudio.play();
+ if(attempt&&typeof attempt.then==='function'){
+  attempt.then(()=>{
+   hooterAudio.pause();
+   try{hooterAudio.currentTime=0}catch(e){}
+   hooterAudio.muted=wasMuted;
+   hooterUnlocked=true;
+  }).catch(error=>{
+   hooterAudio.muted=wasMuted;
+   console.warn('Hooter audio has not been unlocked yet:',error);
+  });
+ }
+}
+
+function playHooter(){
+ if(muted)return;
+ try{
+  hooterAudio.pause();
+  hooterAudio.currentTime=0;
+  hooterAudio.muted=false;
+  const playback=hooterAudio.play();
+  if(playback&&typeof playback.catch==='function')playback.catch(error=>{
+   console.warn('Could not play hooter.mp3. Check the file path and browser audio permission:',error);
+  });
+ }catch(error){console.warn('Hooter playback failed:',error)}
+}
+
+const SFX={
+ tick:()=>tone(1200,.05,'square',.08),
+ buzz:playHooter,
+ ok:()=>{tone(660,.15,'triangle');tone(880,.3,'triangle',.2,.12)},
+ skip:()=>tone(900,.25,'sine',.12,0,200)
+};
 // ===== Network: BroadcastChannel demo, or Firebase RTDB if configured =====
 const Net={id:Math.random().toString(36).slice(2),t0:Date.now(),
 open(c,cb){this.cb=cb;this.ready=Promise.resolve();
@@ -169,7 +225,7 @@ rm(v){const[k,o]=v.split('|');S.c[k]=S.c[k].filter(x=>x!=o);R()},
 step(v){const k=v[0],d=v[1]=='+'?1:-1;if(k=='p'){const n=S.players.length+d;if(n<2||n>16)return;d>0?S.players.push('Player '+n):S.players.pop()}else if(k=='t')S.set.tc=Math.min(4,Math.max(2,S.set.tc+d));else if(!S.set.inf)S.set.rounds=Math.min(10,Math.max(1,S.set.rounds+d));R()},
 inf(){S.set.inf=!S.set.inf;R()},teams(){S.set.team=!S.set.team;R()},tm(i){S.tm[i]=(tmOf(+i)+1)%S.set.tc;R()},pen(){S.set.pen=!S.set.pen;R()},time(v){S.set.time=+v;R()},guess(v){S.set.guess=v;R()},hint(){hint=true;R()},
 start(){startMatch()},
-go(){mode=='guest'?Net.send({t:'act',a:'go',name:me}):act('go')},
+go(){unlockHooter();mode=='guest'?Net.send({t:'act',a:'go',name:me}):act('go')},
 ok(){SFX.ok();mode=='guest'?Net.send({t:'act',a:'ok',name:me}):act('ok')},skip(){SFX.skip();mode=='guest'?Net.send({t:'act',a:'skip',name:me}):act('skip')},
 re(){mode=='guest'?Net.send({t:'act',a:'re',name:me}):act('re')},re0(){mode=='guest'?Net.send({t:'act',a:'x',name:me}):act('x')},endm(){hint=false;S.phase='final';commit()},
 again(){clearCf();hint=false;lastS=0;S.phase='lobby';S.turn=0;S.scores={};S.corr={};commit()}};
