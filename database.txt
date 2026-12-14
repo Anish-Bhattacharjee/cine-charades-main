@@ -23447,6 +23447,45 @@
     "studio": ""
   },
   {
+    "id": 202622,
+    "type": "Movie",
+    "title": "Adipurush",
+    "movieReference": "Adipurush",
+    "year": 2023,
+    "difficulty": "Cinephile",
+    "decade": "2020s–Present",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Prabhas",
+      "Kriti Sanon",
+      "Saif Ali Khan",
+      "Sunny Singh",
+      "Devdatta Nage"
+    ],
+    "directors": [
+      "Om Raut"
+    ],
+    "producers": [
+      "Bhushan Kumar",
+      "Krishan Kumar",
+      "Om Raut",
+      "Prasad Sutar",
+      "Rajesh Nair"
+    ],
+    "musicComposers": [
+      "Sanchit Balhara",
+      "Ankit Balhara",
+      "Ajay-Atul",
+      "Sachet-Parampara"
+    ],
+    "studio": "T-Series Films, Retrophiles"
+  },
+  {
     "id": 202401,
     "type": "Movie",
     "title": "Pushpa 2: The Rule",
