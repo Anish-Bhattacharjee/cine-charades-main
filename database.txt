@@ -12424,6 +12424,40 @@
     "studio": ""
   },
   {
+    "id": 202627,
+    "type": "Movie",
+    "title": "King Uncle",
+    "movieReference": "King Uncle",
+    "year": 1993,
+    "difficulty": "Legends",
+    "decade": "1990s–2000s",
+    "genre": [
+      "Comedy"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Jackie Shroff",
+      "Shah Rukh Khan",
+      "Anu Aggarwal",
+      "Nagma",
+      "Paresh Rawal",
+      "Sushmita Mukherjee",
+      "Deven Verma",
+      "Pooja Ruparel"
+    ],
+    "directors": [
+      "Rakesh Roshan"
+    ],
+    "producers": [
+      "Rakesh Roshan"
+    ],
+    "musicComposers": [
+      "Rajesh Roshan"
+    ],
+    "studio": "Filmkraft Productions Pvt. Ltd"
+  },
+  {
     "id": 199401,
     "type": "Movie",
     "title": "Hum Aapke Hain Koun..!",
