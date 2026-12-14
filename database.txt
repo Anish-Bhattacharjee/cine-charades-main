@@ -18022,6 +18022,34 @@
     "studio": ""
   },
   {
+    "id": 202623,
+    "type": "Movie",
+    "title": "Ra.One",
+    "movieReference": "Ra.One",
+    "year": 2011,
+    "difficulty": "Medium",
+    "decade": "2010s–2020s",
+    "genre": [
+      "Action",
+      "Sci-Fi/Fantasy"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Shah Rukh Khan"
+    ],
+    "directors": [
+      "Anubhav Sinha"
+    ],
+    "producers": [
+      "Gauri Khan"
+    ],
+    "musicComposers": [
+      "Vishal–Shekhar"
+    ],
+    "studio": "RED CHILLIES ENTERTAINMENT"
+  },
+  {
     "id": 201201,
     "type": "Movie",
     "title": "Barfi!",
