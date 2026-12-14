@@ -12129,6 +12129,40 @@
     "studio": "Eagle Films"
   },
   {
+    "id": 202626,
+    "type": "Movie",
+    "title": "dil aashna hai",
+    "movieReference": "dil aashna hai",
+    "year": 1992,
+    "difficulty": "Legends",
+    "decade": "1990s–2000s",
+    "genre": [
+      "Comedy",
+      "Romance"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Jeetendra",
+      "Mithun Chakraborty",
+      "Shah Rukh Khan",
+      "Amrita Singh",
+      "Sonu Walia",
+      "Divya Bharti",
+      "Dimple Kapadia"
+    ],
+    "directors": [
+      "Hema Malini"
+    ],
+    "producers": [
+      "Hema Malini"
+    ],
+    "musicComposers": [
+      "Anand–Milind"
+    ],
+    "studio": "H. M. Creations"
+  },
+  {
     "id": 199301,
     "type": "Movie",
     "title": "Baazigar",
