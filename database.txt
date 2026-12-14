@@ -15683,6 +15683,35 @@
     "studio": ""
   },
   {
+    "id": 202624,
+    "type": "Movie",
+    "title": "Paheli",
+    "movieReference": "Paheli",
+    "year": 2005,
+    "difficulty": "Legends",
+    "decade": "2000s–2010s",
+    "genre": [
+      "Horror",
+      "Musical",
+      "Thriller"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Shah Rukh KhanRani Mukerji"
+    ],
+    "directors": [
+      "Amol Palekar"
+    ],
+    "producers": [
+      "Gauri Khan"
+    ],
+    "musicComposers": [
+      "M. M. Kreem"
+    ],
+    "studio": "Red Chillies Entertainment"
+  },
+  {
     "id": 200601,
     "type": "Movie",
     "title": "Rang De Basanti",
