@@ -6,7 +6,7 @@ const FIREBASE_CONFIG={apiKey:"",authDomain:"",databaseURL:"",projectId:""};
 // ===== DATABASE MANAGEMENT API =====
 // Set this to your deployed Cloudflare Worker URL (without a trailing slash).
 // Example: https://cine-charades-database.<your-account>.workers.dev
-const DATABASE_WRITE_API_URL = '';
+const DATABASE_WRITE_API_URL = 'cine-charades-database.anishbhattacharjee4.workers.dev';
 // ===== GAME DATABASE: paste/extend items using this exact schema =====
 let GAME_DATABASE = [];
 const OPT={
