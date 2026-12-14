@@ -12100,6 +12100,35 @@
     "studio": ""
   },
   {
+    "id": 202625,
+    "type": "Movie",
+    "title": "Chamatkar",
+    "movieReference": "Chamatkar",
+    "year": 1992,
+    "difficulty": "Cinephile",
+    "decade": "1990s–2000s",
+    "genre": [
+      "Horror",
+      "Comedy",
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Naseeruddin ShahShah Rukh KhanUrmila MatondkarShammi Kapoor"
+    ],
+    "directors": [
+      "Rajiv Mehra"
+    ],
+    "producers": [
+      "Parvesh C. Mehra"
+    ],
+    "musicComposers": [
+      "Anu Malik"
+    ],
+    "studio": "Eagle Films"
+  },
+  {
     "id": 199301,
     "type": "Movie",
     "title": "Baazigar",
