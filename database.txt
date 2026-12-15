@@ -18173,7 +18173,7 @@
     "musicComposers": [
       "Vishal–Shekhar"
     ],
-    "studio": "RED CHILLIES ENTERTAINMENT"
+    "studio": "Red Chillies Entertainment"
   },
   {
     "id": 201201,
