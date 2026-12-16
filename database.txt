@@ -29756,5 +29756,7883 @@
       "Raju Singh"
     ],
     "studio": "Tips Films; Maximilian Films"
+  },
+  {
+    "id": 202745,
+    "type": "Movie",
+    "title": "Wanted",
+    "movieReference": "Wanted",
+    "year": 2009,
+    "difficulty": "Lite",
+    "decade": "2000s",
+    "genre": [
+      "Action",
+      "Romance"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Salman Khan",
+      "Ayesha Takia"
+    ],
+    "directors": [
+      "Prabhu Deva"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sajid-Wajid"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202746,
+    "type": "Movie",
+    "title": "Anjaana Anjaani",
+    "movieReference": "Anjaana Anjaani",
+    "year": 2010,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Drama",
+      "Musical"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Ranbir Kapoor",
+      "Priyanka Chopra"
+    ],
+    "directors": [
+      "Siddharth Anand"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Vishal-Shekhar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202747,
+    "type": "Movie",
+    "title": "Kites",
+    "movieReference": "Kites",
+    "year": 2010,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Action",
+      "Thriller"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Hrithik Roshan",
+      "Barbara Mori"
+    ],
+    "directors": [
+      "Anurag Basu"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Rajesh Roshan"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202748,
+    "type": "Movie",
+    "title": "Guzaarish",
+    "movieReference": "Guzaarish",
+    "year": 2010,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Drama",
+      "Romance",
+      "Musical"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Hrithik Roshan",
+      "Aishwarya Rai"
+    ],
+    "directors": [
+      "Sanjay Leela Bhansali"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sanjay Leela Bhansali"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202749,
+    "type": "Movie",
+    "title": "I Hate Luv Storys",
+    "movieReference": "I Hate Luv Storys",
+    "year": 2010,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Comedy"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Imran Khan",
+      "Sonam Kapoor"
+    ],
+    "directors": [
+      "Punit Malhotra"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Vishal-Shekhar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202750,
+    "type": "Movie",
+    "title": "Tere Bin Laden",
+    "movieReference": "Tere Bin Laden",
+    "year": 2010,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Comedy"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Ali Zafar",
+      "Pradhuman Singh"
+    ],
+    "directors": [
+      "Abhishek Sharma"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Ram Sampath"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202751,
+    "type": "Movie",
+    "title": "Ishqiya",
+    "movieReference": "Ishqiya",
+    "year": 2010,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Comedy",
+      "Drama",
+      "Thriller"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Naseeruddin Shah",
+      "Vidya Balan",
+      "Arshad Warsi"
+    ],
+    "directors": [
+      "Abhishek Chaubey"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Vishal Bhardwaj"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202752,
+    "type": "Movie",
+    "title": "Singam",
+    "movieReference": "Singam",
+    "year": 2010,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Action"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Suriya",
+      "Anushka Shetty"
+    ],
+    "directors": [
+      "Hari"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Devi Sri Prasad"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202753,
+    "type": "Movie",
+    "title": "Madrasapattinam",
+    "movieReference": "Madrasapattinam",
+    "year": 2010,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Arya",
+      "Amy Jackson"
+    ],
+    "directors": [
+      "A.L. Vijay"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "G.V. Prakash Kumar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202754,
+    "type": "Movie",
+    "title": "Mynaa",
+    "movieReference": "Mynaa",
+    "year": 2010,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Vidharth",
+      "Amala Paul"
+    ],
+    "directors": [
+      "Prabhu Solomon"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "D. Imman"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202755,
+    "type": "Movie",
+    "title": "Angadi Theru",
+    "movieReference": "Angadi Theru",
+    "year": 2010,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Drama",
+      "Romance"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Mahesh",
+      "Anjali"
+    ],
+    "directors": [
+      "Vasanthabalan"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "G.V. Prakash Kumar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202756,
+    "type": "Movie",
+    "title": "Naan Mahaan Alla",
+    "movieReference": "Naan Mahaan Alla",
+    "year": 2010,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Karthi",
+      "Kajal Aggarwal"
+    ],
+    "directors": [
+      "Suseenthiran"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Yuvan Shankar Raja"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202757,
+    "type": "Movie",
+    "title": "Ye Maaya Chesave",
+    "movieReference": "Ye Maaya Chesave",
+    "year": 2010,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Musical"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Naga Chaitanya",
+      "Samantha"
+    ],
+    "directors": [
+      "Gautham Vasudev Menon"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "A.R. Rahman"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202758,
+    "type": "Movie",
+    "title": "Simha",
+    "movieReference": "Simha",
+    "year": 2010,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Nandamuri Balakrishna",
+      "Nayanthara"
+    ],
+    "directors": [
+      "Boyapati Srinu"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Chakri"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202759,
+    "type": "Movie",
+    "title": "Brindavanam",
+    "movieReference": "Brindavanam",
+    "year": 2010,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Comedy",
+      "Romance"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "N.T. Rama Rao Jr.",
+      "Kajal Aggarwal"
+    ],
+    "directors": [
+      "Vamshi Paidipally"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "S. Thaman"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202760,
+    "type": "Movie",
+    "title": "Vedam",
+    "movieReference": "Vedam",
+    "year": 2010,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Drama"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Allu Arjun",
+      "Anushka Shetty",
+      "Manoj Manchu"
+    ],
+    "directors": [
+      "Krish"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "M.M. Keeravani"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202761,
+    "type": "Movie",
+    "title": "Jackie",
+    "movieReference": "Jackie",
+    "year": 2010,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Comedy"
+    ],
+    "language": "Kannada",
+    "country": "India",
+    "actors": [
+      "Puneeth Rajkumar",
+      "Bhavana"
+    ],
+    "directors": [
+      "Soori"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "V. Harikrishna"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202762,
+    "type": "Movie",
+    "title": "Natarang",
+    "movieReference": "Natarang",
+    "year": 2010,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Drama",
+      "Musical"
+    ],
+    "language": "Marathi",
+    "country": "India",
+    "actors": [
+      "Atul Kulkarni",
+      "Sonalee Kulkarni"
+    ],
+    "directors": [
+      "Ravi Jadhav"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Ajay-Atul"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202763,
+    "type": "Movie",
+    "title": "Autograph",
+    "movieReference": "Autograph",
+    "year": 2010,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Drama",
+      "Romance"
+    ],
+    "language": "Bengali",
+    "country": "India",
+    "actors": [
+      "Prosenjit Chatterjee",
+      "Nandana Sen"
+    ],
+    "directors": [
+      "Srijit Mukherji"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Indraadip Dasgupta"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202764,
+    "type": "Movie",
+    "title": "Murder 2",
+    "movieReference": "Murder 2",
+    "year": 2011,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Thriller",
+      "Musical"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Emraan Hashmi",
+      "Jacqueline Fernandez"
+    ],
+    "directors": [
+      "Mohit Suri"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Mithoon"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202765,
+    "type": "Movie",
+    "title": "Force",
+    "movieReference": "Force",
+    "year": 2011,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Thriller"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "John Abraham",
+      "Genelia D'Souza",
+      "Vidyut Jammwal"
+    ],
+    "directors": [
+      "Nishikant Kamat"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Harris Jayaraj"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202766,
+    "type": "Movie",
+    "title": "Mere Brother Ki Dulhan",
+    "movieReference": "Mere Brother Ki Dulhan",
+    "year": 2011,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Comedy",
+      "Romance"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Imran Khan",
+      "Katrina Kaif",
+      "Ali Zafar"
+    ],
+    "directors": [
+      "Ali Abbas Zafar"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sohail Sen"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202767,
+    "type": "Movie",
+    "title": "Ra.One",
+    "movieReference": "Ra.One",
+    "year": 2011,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Fantasy",
+      "Action"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Shah Rukh Khan",
+      "Kareena Kapoor"
+    ],
+    "directors": [
+      "Anubhav Sinha"
+    ],
+    "producers": [
+      "Gauri Khan"
+    ],
+    "musicComposers": [
+      "Vishal-Shekhar"
+    ],
+    "studio": "Red Chillies Entertainment"
+  },
+  {
+    "id": 202768,
+    "type": "Movie",
+    "title": "Chillar Party",
+    "movieReference": "Chillar Party",
+    "year": 2011,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Irrfan Khan"
+    ],
+    "directors": [
+      "Vikas Bahl",
+      "Nitesh Tiwari"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Amit Trivedi"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202769,
+    "type": "Movie",
+    "title": "No One Killed Jessica",
+    "movieReference": "No One Killed Jessica",
+    "year": 2011,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Drama",
+      "Thriller"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Rani Mukerji",
+      "Vidya Balan"
+    ],
+    "directors": [
+      "Raj Kumar Gupta"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Amit Trivedi"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202770,
+    "type": "Movie",
+    "title": "Stanley Ka Dabba",
+    "movieReference": "Stanley Ka Dabba",
+    "year": 2011,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Drama",
+      "Comedy"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Partho Gupte",
+      "Amole Gupte"
+    ],
+    "directors": [
+      "Amole Gupte"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Hitesh Sonik"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202771,
+    "type": "Movie",
+    "title": "7aum Arivu",
+    "movieReference": "7aum Arivu",
+    "year": 2011,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Fantasy"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Suriya",
+      "Shruti Haasan"
+    ],
+    "directors": [
+      "A.R. Murugadoss"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Harris Jayaraj"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202772,
+    "type": "Movie",
+    "title": "Mankatha",
+    "movieReference": "Mankatha",
+    "year": 2011,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Thriller"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Ajith Kumar",
+      "Trisha"
+    ],
+    "directors": [
+      "Venkat Prabhu"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Yuvan Shankar Raja"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202773,
+    "type": "Movie",
+    "title": "Engeyum Eppothum",
+    "movieReference": "Engeyum Eppothum",
+    "year": 2011,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Jai",
+      "Sharvanand",
+      "Anjali"
+    ],
+    "directors": [
+      "M. Saravanan"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "C. Sathya"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202774,
+    "type": "Movie",
+    "title": "Ko",
+    "movieReference": "Ko",
+    "year": 2011,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Thriller"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Jiiva",
+      "Karthika Nair"
+    ],
+    "directors": [
+      "K.V. Anand"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Harris Jayaraj"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202775,
+    "type": "Movie",
+    "title": "Mouna Guru",
+    "movieReference": "Mouna Guru",
+    "year": 2011,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Thriller",
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Arulnithi",
+      "Iniya"
+    ],
+    "directors": [
+      "Santhakumar"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "S. Thaman"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202776,
+    "type": "Movie",
+    "title": "Mr. Perfect",
+    "movieReference": "Mr. Perfect",
+    "year": 2011,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Comedy"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Prabhas",
+      "Kajal Aggarwal"
+    ],
+    "directors": [
+      "Dasaradh"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Devi Sri Prasad"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202777,
+    "type": "Movie",
+    "title": "100% Love",
+    "movieReference": "100% Love",
+    "year": 2011,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Comedy"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Naga Chaitanya",
+      "Tamannaah"
+    ],
+    "directors": [
+      "Sukumar"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Devi Sri Prasad"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202778,
+    "type": "Movie",
+    "title": "Oosaravelli",
+    "movieReference": "Oosaravelli",
+    "year": 2011,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Romance"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "N.T. Rama Rao Jr.",
+      "Tamannaah"
+    ],
+    "directors": [
+      "Surender Reddy"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Devi Sri Prasad"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202779,
+    "type": "Movie",
+    "title": "Sri Rama Rajyam",
+    "movieReference": "Sri Rama Rajyam",
+    "year": 2011,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Drama",
+      "Fantasy"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Nandamuri Balakrishna",
+      "Nayanthara"
+    ],
+    "directors": [
+      "Bapu"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Ilaiyaraaja"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202780,
+    "type": "Movie",
+    "title": "Indian Rupee",
+    "movieReference": "Indian Rupee",
+    "year": 2011,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Prithviraj Sukumaran",
+      "Tini Tom"
+    ],
+    "directors": [
+      "Ranjith"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Shahabaz Aman"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202781,
+    "type": "Movie",
+    "title": "Sanju Weds Geetha",
+    "movieReference": "Sanju Weds Geetha",
+    "year": 2011,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Musical"
+    ],
+    "language": "Kannada",
+    "country": "India",
+    "actors": [
+      "Ramya",
+      "Srinagar Kitty"
+    ],
+    "directors": [
+      "Nagashekar"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Jassie Gift"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202782,
+    "type": "Movie",
+    "title": "Paramathma",
+    "movieReference": "Paramathma",
+    "year": 2011,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Comedy",
+      "Drama"
+    ],
+    "language": "Kannada",
+    "country": "India",
+    "actors": [
+      "Puneeth Rajkumar",
+      "Deepa Sannidhi"
+    ],
+    "directors": [
+      "Yogaraj Bhat"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "V. Harikrishna"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202783,
+    "type": "Movie",
+    "title": "Talaash",
+    "movieReference": "Talaash",
+    "year": 2012,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Thriller",
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Aamir Khan",
+      "Rani Mukerji",
+      "Kareena Kapoor"
+    ],
+    "directors": [
+      "Reema Kagti"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Ram Sampath"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202784,
+    "type": "Movie",
+    "title": "Student of the Year",
+    "movieReference": "Student of the Year",
+    "year": 2012,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Drama",
+      "Musical"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Varun Dhawan",
+      "Alia Bhatt",
+      "Sidharth Malhotra"
+    ],
+    "directors": [
+      "Karan Johar"
+    ],
+    "producers": [
+      "Hiroo Yash Johar",
+      "Karan Johar"
+    ],
+    "musicComposers": [
+      "Vishal-Shekhar"
+    ],
+    "studio": "Dharma Productions"
+  },
+  {
+    "id": 202785,
+    "type": "Movie",
+    "title": "Rowdy Rathore",
+    "movieReference": "Rowdy Rathore",
+    "year": 2012,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Comedy"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Akshay Kumar",
+      "Sonakshi Sinha"
+    ],
+    "directors": [
+      "Prabhu Deva"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sajid-Wajid"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202786,
+    "type": "Movie",
+    "title": "Housefull 2",
+    "movieReference": "Housefull 2",
+    "year": 2012,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Comedy"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Akshay Kumar",
+      "John Abraham",
+      "Riteish Deshmukh"
+    ],
+    "directors": [
+      "Sajid Khan"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sajid-Wajid"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202787,
+    "type": "Movie",
+    "title": "Bol Bachchan",
+    "movieReference": "Bol Bachchan",
+    "year": 2012,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Comedy"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Ajay Devgn",
+      "Abhishek Bachchan"
+    ],
+    "directors": [
+      "Rohit Shetty"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Himesh Reshammiya"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202788,
+    "type": "Movie",
+    "title": "Dabangg 2",
+    "movieReference": "Dabangg 2",
+    "year": 2012,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Comedy"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Salman Khan",
+      "Sonakshi Sinha"
+    ],
+    "directors": [
+      "Arbaaz Khan"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sajid-Wajid"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202789,
+    "type": "Movie",
+    "title": "Shanghai",
+    "movieReference": "Shanghai",
+    "year": 2012,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Thriller",
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Emraan Hashmi",
+      "Abhay Deol",
+      "Kalki Koechlin"
+    ],
+    "directors": [
+      "Dibakar Banerjee"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Vishal-Shekhar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202790,
+    "type": "Movie",
+    "title": "Nanban",
+    "movieReference": "Nanban",
+    "year": 2012,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Vijay",
+      "Jiiva",
+      "Srikanth"
+    ],
+    "directors": [
+      "S. Shankar"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Harris Jayaraj"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202791,
+    "type": "Movie",
+    "title": "Neethaane En Ponvasantham",
+    "movieReference": "Neethaane En Ponvasantham",
+    "year": 2012,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Jiiva",
+      "Samantha"
+    ],
+    "directors": [
+      "Gautham Vasudev Menon"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Ilaiyaraaja"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202792,
+    "type": "Movie",
+    "title": "Pizza",
+    "movieReference": "Pizza",
+    "year": 2012,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Horror",
+      "Thriller"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Vijay Sethupathi",
+      "Remya Nambeesan"
+    ],
+    "directors": [
+      "Karthik Subbaraj"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Santhosh Narayanan"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202793,
+    "type": "Movie",
+    "title": "Attakathi",
+    "movieReference": "Attakathi",
+    "year": 2012,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Comedy"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Dinesh",
+      "Nandita Swetha"
+    ],
+    "directors": [
+      "Pa. Ranjith"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Santhosh Narayanan"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202794,
+    "type": "Movie",
+    "title": "Julayi",
+    "movieReference": "Julayi",
+    "year": 2012,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Comedy"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Allu Arjun",
+      "Ileana D'Cruz"
+    ],
+    "directors": [
+      "Trivikram Srinivas"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Devi Sri Prasad"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202795,
+    "type": "Movie",
+    "title": "Businessman",
+    "movieReference": "Businessman",
+    "year": 2012,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Mahesh Babu",
+      "Kajal Aggarwal"
+    ],
+    "directors": [
+      "Puri Jagannadh"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "S. Thaman"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202796,
+    "type": "Movie",
+    "title": "Ishq",
+    "movieReference": "Ishq",
+    "year": 2012,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Comedy"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Nithiin",
+      "Nithya Menen"
+    ],
+    "directors": [
+      "Vikram Kumar"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Anup Rubens"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202797,
+    "type": "Movie",
+    "title": "22 Female Kottayam",
+    "movieReference": "22 Female Kottayam",
+    "year": 2012,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Thriller",
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Fahadh Faasil",
+      "Rima Kallingal"
+    ],
+    "directors": [
+      "Aashiq Abu"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Bijibal"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202798,
+    "type": "Movie",
+    "title": "Thattathin Marayathu",
+    "movieReference": "Thattathin Marayathu",
+    "year": 2012,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Musical"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Nivin Pauly",
+      "Isha Talwar"
+    ],
+    "directors": [
+      "Vineeth Sreenivasan"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Shaan Rahman"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202799,
+    "type": "Movie",
+    "title": "Jatt & Juliet",
+    "movieReference": "Jatt & Juliet",
+    "year": 2012,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Comedy",
+      "Romance"
+    ],
+    "language": "Punjabi",
+    "country": "India",
+    "actors": [
+      "Diljit Dosanjh",
+      "Neeru Bajwa"
+    ],
+    "directors": [
+      "Anurag Singh"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Jaidev Kumar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202800,
+    "type": "Movie",
+    "title": "Carry On Jatta",
+    "movieReference": "Carry On Jatta",
+    "year": 2012,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Comedy"
+    ],
+    "language": "Punjabi",
+    "country": "India",
+    "actors": [
+      "Gippy Grewal",
+      "Mahie Gill"
+    ],
+    "directors": [
+      "Smeep Kang"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Jaidev Kumar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202801,
+    "type": "Movie",
+    "title": "Bhooter Bhabishyat",
+    "movieReference": "Bhooter Bhabishyat",
+    "year": 2012,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Comedy",
+      "Fantasy"
+    ],
+    "language": "Bengali",
+    "country": "India",
+    "actors": [
+      "Paran Bandopadhyay",
+      "Barun Chanda"
+    ],
+    "directors": [
+      "Anik Dutta"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Debojyoti Mishra"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202802,
+    "type": "Movie",
+    "title": "Raanjhanaa",
+    "movieReference": "Raanjhanaa",
+    "year": 2013,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Drama",
+      "Musical"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Dhanush",
+      "Sonam Kapoor"
+    ],
+    "directors": [
+      "Aanand L. Rai"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "A.R. Rahman"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202803,
+    "type": "Movie",
+    "title": "Fukrey",
+    "movieReference": "Fukrey",
+    "year": 2013,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Comedy"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Pulkit Samrat",
+      "Varun Sharma",
+      "Ali Fazal"
+    ],
+    "directors": [
+      "Mrigdeep Singh Lamba"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Ram Sampath"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202804,
+    "type": "Movie",
+    "title": "Kai Po Che!",
+    "movieReference": "Kai Po Che!",
+    "year": 2013,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Sushant Singh Rajput",
+      "Rajkummar Rao",
+      "Amit Sadh"
+    ],
+    "directors": [
+      "Abhishek Kapoor"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Amit Trivedi"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202805,
+    "type": "Movie",
+    "title": "Madras Cafe",
+    "movieReference": "Madras Cafe",
+    "year": 2013,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Thriller",
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "John Abraham",
+      "Nargis Fakhri"
+    ],
+    "directors": [
+      "Shoojit Sircar"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Shantanu Moitra"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202806,
+    "type": "Movie",
+    "title": "Jolly LLB",
+    "movieReference": "Jolly LLB",
+    "year": 2013,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Arshad Warsi",
+      "Boman Irani"
+    ],
+    "directors": [
+      "Subhash Kapoor"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Krsna Solo"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202807,
+    "type": "Movie",
+    "title": "Ship of Theseus",
+    "movieReference": "Ship of Theseus",
+    "year": 2013,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Aida El-Kashef",
+      "Neeraj Kabi"
+    ],
+    "directors": [
+      "Anand Gandhi"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Naren Chandavarkar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202808,
+    "type": "Movie",
+    "title": "Raja Rani",
+    "movieReference": "Raja Rani",
+    "year": 2013,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Comedy",
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Arya",
+      "Nayanthara",
+      "Jai"
+    ],
+    "directors": [
+      "Atlee"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "G.V. Prakash Kumar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202809,
+    "type": "Movie",
+    "title": "Pandiya Nadu",
+    "movieReference": "Pandiya Nadu",
+    "year": 2013,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Vishal",
+      "Lakshmi Menon"
+    ],
+    "directors": [
+      "Suseenthiran"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "D. Imman"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202810,
+    "type": "Movie",
+    "title": "Arrambam",
+    "movieReference": "Arrambam",
+    "year": 2013,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Thriller"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Ajith Kumar",
+      "Arya"
+    ],
+    "directors": [
+      "Vishnuvardhan"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Yuvan Shankar Raja"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202811,
+    "type": "Movie",
+    "title": "Mirchi",
+    "movieReference": "Mirchi",
+    "year": 2013,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Drama",
+      "Romance"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Prabhas",
+      "Anushka Shetty"
+    ],
+    "directors": [
+      "Koratala Siva"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Devi Sri Prasad"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202812,
+    "type": "Movie",
+    "title": "Seethamma Vakitlo Sirimalle Chettu",
+    "movieReference": "Seethamma Vakitlo Sirimalle Chettu",
+    "year": 2013,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Drama",
+      "Comedy"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Venkatesh",
+      "Mahesh Babu"
+    ],
+    "directors": [
+      "Srikanth Addala"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Mickey J. Meyer"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202813,
+    "type": "Movie",
+    "title": "Baadshah",
+    "movieReference": "Baadshah",
+    "year": 2013,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Comedy"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "N.T. Rama Rao Jr.",
+      "Kajal Aggarwal"
+    ],
+    "directors": [
+      "Srinu Vaitla"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "S. Thaman"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202814,
+    "type": "Movie",
+    "title": "Celluloid",
+    "movieReference": "Celluloid",
+    "year": 2013,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Biography",
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Prithviraj Sukumaran",
+      "Mamta Mohandas"
+    ],
+    "directors": [
+      "Kamal"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "M. Jayachandran"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202815,
+    "type": "Movie",
+    "title": "Memories",
+    "movieReference": "Memories",
+    "year": 2013,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Thriller"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Prithviraj Sukumaran",
+      "Meghana Raj"
+    ],
+    "directors": [
+      "Jeethu Joseph"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Anil Johnson"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202816,
+    "type": "Movie",
+    "title": "Annayum Rasoolum",
+    "movieReference": "Annayum Rasoolum",
+    "year": 2013,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Fahadh Faasil",
+      "Andrea Jeremiah"
+    ],
+    "directors": [
+      "Rajeev Ravi"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "K"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202817,
+    "type": "Movie",
+    "title": "North 24 Kaatham",
+    "movieReference": "North 24 Kaatham",
+    "year": 2013,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Fahadh Faasil",
+      "Swathi Reddy"
+    ],
+    "directors": [
+      "Anil Radhakrishnan Menon"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Govind Menon"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202818,
+    "type": "Movie",
+    "title": "Neram",
+    "movieReference": "Neram",
+    "year": 2013,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Comedy",
+      "Thriller"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Nivin Pauly",
+      "Nazriya Nazim"
+    ],
+    "directors": [
+      "Alphonse Puthren"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Rajesh Murugesan"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202819,
+    "type": "Movie",
+    "title": "Lucia",
+    "movieReference": "Lucia",
+    "year": 2013,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Thriller",
+      "Drama"
+    ],
+    "language": "Kannada",
+    "country": "India",
+    "actors": [
+      "Satish Ninasam",
+      "Sruthi Hariharan"
+    ],
+    "directors": [
+      "Pawan Kumar"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Poornachandra Tejaswi"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202820,
+    "type": "Movie",
+    "title": "Bhajarangi",
+    "movieReference": "Bhajarangi",
+    "year": 2013,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Fantasy"
+    ],
+    "language": "Kannada",
+    "country": "India",
+    "actors": [
+      "Shiva Rajkumar",
+      "Aindrita Ray"
+    ],
+    "directors": [
+      "Harsha"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Arjun Janya"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202821,
+    "type": "Movie",
+    "title": "Duniyadari",
+    "movieReference": "Duniyadari",
+    "year": 2013,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Drama"
+    ],
+    "language": "Marathi",
+    "country": "India",
+    "actors": [
+      "Swapnil Joshi",
+      "Sai Tamhankar"
+    ],
+    "directors": [
+      "Sanjay Jadhav"
+    ],
+    "producers": [],
+    "musicComposers": [],
+    "studio": ""
+  },
+  {
+    "id": 202822,
+    "type": "Movie",
+    "title": "Fandry",
+    "movieReference": "Fandry",
+    "year": 2013,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Drama"
+    ],
+    "language": "Marathi",
+    "country": "India",
+    "actors": [
+      "Somnath Awghade",
+      "Rajeshwari Kharat"
+    ],
+    "directors": [
+      "Nagraj Manjule"
+    ],
+    "producers": [],
+    "musicComposers": [],
+    "studio": ""
+  },
+  {
+    "id": 202823,
+    "type": "Movie",
+    "title": "Ek Villain",
+    "movieReference": "Ek Villain",
+    "year": 2014,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Thriller",
+      "Romance",
+      "Musical"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Sidharth Malhotra",
+      "Shraddha Kapoor",
+      "Riteish Deshmukh"
+    ],
+    "directors": [
+      "Mohit Suri"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Mithoon"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202824,
+    "type": "Movie",
+    "title": "Holiday: A Soldier Is Never Off Duty",
+    "movieReference": "Holiday: A Soldier Is Never Off Duty",
+    "year": 2014,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Thriller"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Akshay Kumar",
+      "Sonakshi Sinha"
+    ],
+    "directors": [
+      "A.R. Murugadoss"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Pritam"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202825,
+    "type": "Movie",
+    "title": "Humpty Sharma Ki Dulhania",
+    "movieReference": "Humpty Sharma Ki Dulhania",
+    "year": 2014,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Comedy",
+      "Musical"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Varun Dhawan",
+      "Alia Bhatt"
+    ],
+    "directors": [
+      "Shashank Khaitan"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sachin-Jigar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202826,
+    "type": "Movie",
+    "title": "Dedh Ishqiya",
+    "movieReference": "Dedh Ishqiya",
+    "year": 2014,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Naseeruddin Shah",
+      "Madhuri Dixit",
+      "Arshad Warsi"
+    ],
+    "directors": [
+      "Abhishek Chaubey"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Vishal Bhardwaj"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202827,
+    "type": "Movie",
+    "title": "Mary Kom",
+    "movieReference": "Mary Kom",
+    "year": 2014,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Biography",
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Priyanka Chopra",
+      "Darshan Kumaar"
+    ],
+    "directors": [
+      "Omung Kumar"
+    ],
+    "producers": [],
+    "musicComposers": [],
+    "studio": ""
+  },
+  {
+    "id": 202828,
+    "type": "Movie",
+    "title": "Finding Fanny",
+    "movieReference": "Finding Fanny",
+    "year": 2014,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Naseeruddin Shah",
+      "Deepika Padukone",
+      "Arjun Kapoor"
+    ],
+    "directors": [
+      "Homi Adajania"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Mathias Duplessy"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202829,
+    "type": "Movie",
+    "title": "Hasee Toh Phasee",
+    "movieReference": "Hasee Toh Phasee",
+    "year": 2014,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Comedy",
+      "Musical"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Sidharth Malhotra",
+      "Parineeti Chopra"
+    ],
+    "directors": [
+      "Vinil Mathew"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sachin-Jigar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202830,
+    "type": "Movie",
+    "title": "Ankhon Dekhi",
+    "movieReference": "Ankhon Dekhi",
+    "year": 2014,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Drama",
+      "Comedy"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Sanjay Mishra",
+      "Rajat Kapoor"
+    ],
+    "directors": [
+      "Rajat Kapoor"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sagar Desai"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202831,
+    "type": "Movie",
+    "title": "Madras",
+    "movieReference": "Madras",
+    "year": 2014,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Karthi",
+      "Catherine Tresa"
+    ],
+    "directors": [
+      "Pa. Ranjith"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Santhosh Narayanan"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202832,
+    "type": "Movie",
+    "title": "Velaiilla Pattadhari",
+    "movieReference": "Velaiilla Pattadhari",
+    "year": 2014,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Dhanush",
+      "Amala Paul"
+    ],
+    "directors": [
+      "Velraj"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Anirudh Ravichander"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202833,
+    "type": "Movie",
+    "title": "Mundasupatti",
+    "movieReference": "Mundasupatti",
+    "year": 2014,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Comedy"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Vishnu Vishal",
+      "Nandita Swetha"
+    ],
+    "directors": [
+      "Ram"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sean Roldan"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202834,
+    "type": "Movie",
+    "title": "I",
+    "movieReference": "I",
+    "year": 2014,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Thriller",
+      "Romance",
+      "Action"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Vikram",
+      "Amy Jackson"
+    ],
+    "directors": [
+      "S. Shankar"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "A.R. Rahman"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202835,
+    "type": "Movie",
+    "title": "Veeram",
+    "movieReference": "Veeram",
+    "year": 2014,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Ajith Kumar",
+      "Tamannaah"
+    ],
+    "directors": [
+      "Siva"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Devi Sri Prasad"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202836,
+    "type": "Movie",
+    "title": "Manam",
+    "movieReference": "Manam",
+    "year": 2014,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Comedy",
+      "Drama",
+      "Fantasy"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Nagarjuna",
+      "Naga Chaitanya",
+      "Akkineni Nageswara Rao"
+    ],
+    "directors": [
+      "Vikram Kumar"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Anup Rubens"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202837,
+    "type": "Movie",
+    "title": "Legend",
+    "movieReference": "Legend",
+    "year": 2014,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Nandamuri Balakrishna",
+      "Jagapathi Babu"
+    ],
+    "directors": [
+      "Boyapati Srinu"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Devi Sri Prasad"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202838,
+    "type": "Movie",
+    "title": "Karthikeya",
+    "movieReference": "Karthikeya",
+    "year": 2014,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Thriller",
+      "Drama"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Nikhil Siddhartha",
+      "Swati Reddy"
+    ],
+    "directors": [
+      "Chandoo Mondeti"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Shekar Chandra"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202839,
+    "type": "Movie",
+    "title": "How Old Are You?",
+    "movieReference": "How Old Are You?",
+    "year": 2014,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Manju Warrier",
+      "Kunchacko Boban"
+    ],
+    "directors": [
+      "Rosshan Andrrews"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Gopi Sundar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202840,
+    "type": "Movie",
+    "title": "1983",
+    "movieReference": "1983",
+    "year": 2014,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Drama",
+      "Romance"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Nivin Pauly",
+      "Anoop Menon"
+    ],
+    "directors": [
+      "Abrid Shine"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Gopi Sundar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202841,
+    "type": "Movie",
+    "title": "Ulidavaru Kandanthe",
+    "movieReference": "Ulidavaru Kandanthe",
+    "year": 2014,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Thriller",
+      "Drama"
+    ],
+    "language": "Kannada",
+    "country": "India",
+    "actors": [
+      "Rakshit Shetty",
+      "Kishore"
+    ],
+    "directors": [
+      "Rakshit Shetty"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "B. Ajaneesh Loknath"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202842,
+    "type": "Movie",
+    "title": "Ugramm",
+    "movieReference": "Ugramm",
+    "year": 2014,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Kannada",
+    "country": "India",
+    "actors": [
+      "Srimurali",
+      "Haripriya"
+    ],
+    "directors": [
+      "Prashanth Neel"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Ravi Basrur"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202843,
+    "type": "Movie",
+    "title": "Punjab 1984",
+    "movieReference": "Punjab 1984",
+    "year": 2014,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Drama"
+    ],
+    "language": "Punjabi",
+    "country": "India",
+    "actors": [
+      "Diljit Dosanjh",
+      "Kirron Kher"
+    ],
+    "directors": [
+      "Anurag Singh"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Babu Singh Maan"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202844,
+    "type": "Movie",
+    "title": "Jaatishwar",
+    "movieReference": "Jaatishwar",
+    "year": 2014,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Drama",
+      "Musical"
+    ],
+    "language": "Bengali",
+    "country": "India",
+    "actors": [
+      "Prosenjit Chatterjee",
+      "Jisshu Sengupta"
+    ],
+    "directors": [
+      "Srijit Mukherji"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Indraadip Dasgupta"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202845,
+    "type": "Movie",
+    "title": "Lai Bhaari",
+    "movieReference": "Lai Bhaari",
+    "year": 2014,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Marathi",
+    "country": "India",
+    "actors": [
+      "Riteish Deshmukh",
+      "Salman Khan"
+    ],
+    "directors": [
+      "Nishikant Kamat"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Ajay-Atul"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202846,
+    "type": "Movie",
+    "title": "Badlapur",
+    "movieReference": "Badlapur",
+    "year": 2015,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Thriller",
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Varun Dhawan",
+      "Nawazuddin Siddiqui"
+    ],
+    "directors": [
+      "Sriram Raghavan"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sachin-Jigar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202847,
+    "type": "Movie",
+    "title": "Dum Laga Ke Haisha",
+    "movieReference": "Dum Laga Ke Haisha",
+    "year": 2015,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Comedy",
+      "Romance",
+      "Musical"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Ayushmann Khurrana",
+      "Bhumi Pednekar"
+    ],
+    "directors": [
+      "Sharat Katariya"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Anu Malik"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202848,
+    "type": "Movie",
+    "title": "NH10",
+    "movieReference": "NH10",
+    "year": 2015,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Thriller"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Anushka Sharma",
+      "Neil Bhoopalam"
+    ],
+    "directors": [
+      "Navdeep Singh"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sameer Uddin"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202849,
+    "type": "Movie",
+    "title": "Tamasha",
+    "movieReference": "Tamasha",
+    "year": 2015,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Musical",
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Ranbir Kapoor",
+      "Deepika Padukone"
+    ],
+    "directors": [
+      "Imtiaz Ali"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "A.R. Rahman"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202850,
+    "type": "Movie",
+    "title": "Detective Byomkesh Bakshy!",
+    "movieReference": "Detective Byomkesh Bakshy!",
+    "year": 2015,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Thriller"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Sushant Singh Rajput",
+      "Anand Tiwari"
+    ],
+    "directors": [
+      "Dibakar Banerjee"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sneha Khanwalkar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202851,
+    "type": "Movie",
+    "title": "Yennai Arindhaal",
+    "movieReference": "Yennai Arindhaal",
+    "year": 2015,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Thriller"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Ajith Kumar",
+      "Trisha"
+    ],
+    "directors": [
+      "Gautham Vasudev Menon"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Harris Jayaraj"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202852,
+    "type": "Movie",
+    "title": "Papanasam",
+    "movieReference": "Papanasam",
+    "year": 2015,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Thriller",
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Kamal Haasan",
+      "Gautami"
+    ],
+    "directors": [
+      "Jeethu Joseph"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Ghibran"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202853,
+    "type": "Movie",
+    "title": "Vedalam",
+    "movieReference": "Vedalam",
+    "year": 2015,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Ajith Kumar",
+      "Shruti Haasan"
+    ],
+    "directors": [
+      "Siva"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Anirudh Ravichander"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202854,
+    "type": "Movie",
+    "title": "Maari",
+    "movieReference": "Maari",
+    "year": 2015,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Comedy"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Dhanush",
+      "Kajal Aggarwal"
+    ],
+    "directors": [
+      "Balaji Mohan"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Anirudh Ravichander"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202855,
+    "type": "Movie",
+    "title": "Indru Netru Naalai",
+    "movieReference": "Indru Netru Naalai",
+    "year": 2015,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Fantasy",
+      "Comedy",
+      "Thriller"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Vishnu Vishal",
+      "Mia George"
+    ],
+    "directors": [
+      "R. Ravikumar"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Hiphop Tamizha"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202856,
+    "type": "Movie",
+    "title": "Kanche",
+    "movieReference": "Kanche",
+    "year": 2015,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Drama",
+      "Romance",
+      "Action"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Varun Tej",
+      "Pragya Jaiswal"
+    ],
+    "directors": [
+      "Krish"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Chirantan Bhatt"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202857,
+    "type": "Movie",
+    "title": "S/O Satyamurthy",
+    "movieReference": "S/O Satyamurthy",
+    "year": 2015,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Drama",
+      "Comedy"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Allu Arjun",
+      "Samantha"
+    ],
+    "directors": [
+      "Trivikram Srinivas"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Devi Sri Prasad"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202858,
+    "type": "Movie",
+    "title": "Ennu Ninte Moideen",
+    "movieReference": "Ennu Ninte Moideen",
+    "year": 2015,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Prithviraj Sukumaran",
+      "Parvathy Thiruvothu"
+    ],
+    "directors": [
+      "R.S. Vimal"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "M. Jayachandran"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202859,
+    "type": "Movie",
+    "title": "Pathemari",
+    "movieReference": "Pathemari",
+    "year": 2015,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Mammootty"
+    ],
+    "directors": [
+      "Salim Ahamed"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Bijibal"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202860,
+    "type": "Movie",
+    "title": "Mr. and Mrs. Ramachari",
+    "movieReference": "Mr. and Mrs. Ramachari",
+    "year": 2015,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Comedy",
+      "Musical"
+    ],
+    "language": "Kannada",
+    "country": "India",
+    "actors": [
+      "Yash",
+      "Radhika Pandit"
+    ],
+    "directors": [
+      "Santhosh Ananddram"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "V. Harikrishna"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202861,
+    "type": "Movie",
+    "title": "Aligarh",
+    "movieReference": "Aligarh",
+    "year": 2016,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Manoj Bajpayee",
+      "Rajkummar Rao"
+    ],
+    "directors": [
+      "Hansal Mehta"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Karan Gour"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202862,
+    "type": "Movie",
+    "title": "Theri",
+    "movieReference": "Theri",
+    "year": 2016,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Vijay",
+      "Samantha"
+    ],
+    "directors": [
+      "Atlee"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "G.V. Prakash Kumar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202863,
+    "type": "Movie",
+    "title": "24",
+    "movieReference": "24",
+    "year": 2016,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Fantasy",
+      "Action"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Suriya",
+      "Samantha"
+    ],
+    "directors": [
+      "Vikram Kumar"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "A.R. Rahman"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202864,
+    "type": "Movie",
+    "title": "Joker",
+    "movieReference": "Joker",
+    "year": 2016,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Drama",
+      "Comedy"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Guru Somasundaram",
+      "Ramya Pandian"
+    ],
+    "directors": [
+      "Raju Murugan"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sean Roldan"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202865,
+    "type": "Movie",
+    "title": "Janatha Garage",
+    "movieReference": "Janatha Garage",
+    "year": 2016,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "N.T. Rama Rao Jr.",
+      "Mohanlal"
+    ],
+    "directors": [
+      "Koratala Siva"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Devi Sri Prasad"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202866,
+    "type": "Movie",
+    "title": "A Aa",
+    "movieReference": "A Aa",
+    "year": 2016,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Comedy",
+      "Drama"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Nithiin",
+      "Samantha"
+    ],
+    "directors": [
+      "Trivikram Srinivas"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Mickey J. Meyer"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202867,
+    "type": "Movie",
+    "title": "Kshanam",
+    "movieReference": "Kshanam",
+    "year": 2016,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Thriller"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Adivi Sesh",
+      "Adah Sharma"
+    ],
+    "directors": [
+      "Ravikanth Perepu"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sricharan Pakala"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202868,
+    "type": "Movie",
+    "title": "Kammatti Paadam",
+    "movieReference": "Kammatti Paadam",
+    "year": 2016,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Dulquer Salmaan",
+      "Vinayakan"
+    ],
+    "directors": [
+      "Rajeev Ravi"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "John P. Varkey"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202869,
+    "type": "Movie",
+    "title": "Action Hero Biju",
+    "movieReference": "Action Hero Biju",
+    "year": 2016,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Drama",
+      "Comedy"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Nivin Pauly",
+      "Anu Emmanuel"
+    ],
+    "directors": [
+      "Abrid Shine"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Jerry Amaldev"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202870,
+    "type": "Movie",
+    "title": "U Turn",
+    "movieReference": "U Turn",
+    "year": 2016,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Thriller",
+      "Horror"
+    ],
+    "language": "Kannada",
+    "country": "India",
+    "actors": [
+      "Shraddha Srinath",
+      "Roger Narayan"
+    ],
+    "directors": [
+      "Pawan Kumar"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Poornachandra Tejaswi"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202871,
+    "type": "Movie",
+    "title": "Godhi Banna Sadharana Mykattu",
+    "movieReference": "Godhi Banna Sadharana Mykattu",
+    "year": 2016,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Thriller",
+      "Drama"
+    ],
+    "language": "Kannada",
+    "country": "India",
+    "actors": [
+      "Rakshit Shetty",
+      "Anant Nag"
+    ],
+    "directors": [
+      "Hemanth M. Rao"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Charan Raj"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202872,
+    "type": "Movie",
+    "title": "Ventilator",
+    "movieReference": "Ventilator",
+    "year": 2016,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "language": "Marathi",
+    "country": "India",
+    "actors": [
+      "Ashutosh Gowariker",
+      "Jitendra Joshi"
+    ],
+    "directors": [
+      "Rajesh Mapuskar"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Rohan-Rohan"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202873,
+    "type": "Movie",
+    "title": "Jolly LLB 2",
+    "movieReference": "Jolly LLB 2",
+    "year": 2017,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Akshay Kumar",
+      "Huma Qureshi"
+    ],
+    "directors": [
+      "Subhash Kapoor"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Manj Musik"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202874,
+    "type": "Movie",
+    "title": "Hindi Medium",
+    "movieReference": "Hindi Medium",
+    "year": 2017,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Irrfan Khan",
+      "Saba Qamar"
+    ],
+    "directors": [
+      "Saket Chaudhary"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sachin-Jigar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202875,
+    "type": "Movie",
+    "title": "Shubh Mangal Saavdhan",
+    "movieReference": "Shubh Mangal Saavdhan",
+    "year": 2017,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Comedy",
+      "Romance"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Ayushmann Khurrana",
+      "Bhumi Pednekar"
+    ],
+    "directors": [
+      "R.S. Prasanna"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Tanishk-Vayu"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202876,
+    "type": "Movie",
+    "title": "Jagga Jasoos",
+    "movieReference": "Jagga Jasoos",
+    "year": 2017,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Comedy",
+      "Musical"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Ranbir Kapoor",
+      "Katrina Kaif"
+    ],
+    "directors": [
+      "Anurag Basu"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Pritam"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202877,
+    "type": "Movie",
+    "title": "Maanagaram",
+    "movieReference": "Maanagaram",
+    "year": 2017,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Thriller",
+      "Action"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Sundeep Kishan",
+      "Regina Cassandra",
+      "Sri"
+    ],
+    "directors": [
+      "Lokesh Kanagaraj"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Javed Riaz"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202878,
+    "type": "Movie",
+    "title": "Theeran Adhigaaram Ondru",
+    "movieReference": "Theeran Adhigaaram Ondru",
+    "year": 2017,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Thriller"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Karthi",
+      "Rakul Preet Singh"
+    ],
+    "directors": [
+      "H. Vinoth"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Ghibran"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202879,
+    "type": "Movie",
+    "title": "Aramm",
+    "movieReference": "Aramm",
+    "year": 2017,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Drama",
+      "Thriller"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Nayanthara"
+    ],
+    "directors": [
+      "Gopi Nainar"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Ghibran"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202880,
+    "type": "Movie",
+    "title": "Fidaa",
+    "movieReference": "Fidaa",
+    "year": 2017,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Musical"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Varun Tej",
+      "Sai Pallavi"
+    ],
+    "directors": [
+      "Sekhar Kammula"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Shakti Kanth Karthick"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202881,
+    "type": "Movie",
+    "title": "Ghazi",
+    "movieReference": "Ghazi",
+    "year": 2017,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Rana Daggubati",
+      "Taapsee Pannu"
+    ],
+    "directors": [
+      "Sankalp Reddy"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "K"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202882,
+    "type": "Movie",
+    "title": "Khaidi No. 150",
+    "movieReference": "Khaidi No. 150",
+    "year": 2017,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Chiranjeevi",
+      "Kajal Aggarwal"
+    ],
+    "directors": [
+      "V.V. Vinayak"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Devi Sri Prasad"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202883,
+    "type": "Movie",
+    "title": "Thondimuthalum Driksakshiyum",
+    "movieReference": "Thondimuthalum Driksakshiyum",
+    "year": 2017,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Comedy",
+      "Drama",
+      "Thriller"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Suraj Venjaramoodu",
+      "Fahadh Faasil"
+    ],
+    "directors": [
+      "Dileesh Pothan"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Bijibal"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202884,
+    "type": "Movie",
+    "title": "Mayanadi",
+    "movieReference": "Mayanadi",
+    "year": 2017,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Tovino Thomas",
+      "Aishwarya Lekshmi"
+    ],
+    "directors": [
+      "Aashiq Abu"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Rex Vijayan"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202885,
+    "type": "Movie",
+    "title": "Take Off",
+    "movieReference": "Take Off",
+    "year": 2017,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Drama",
+      "Thriller"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Parvathy Thiruvothu",
+      "Kunchacko Boban"
+    ],
+    "directors": [
+      "Mahesh Narayanan"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Shaan Rahman"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202886,
+    "type": "Movie",
+    "title": "Rajakumara",
+    "movieReference": "Rajakumara",
+    "year": 2017,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Kannada",
+    "country": "India",
+    "actors": [
+      "Puneeth Rajkumar",
+      "Priya Anand"
+    ],
+    "directors": [
+      "Santhosh Ananddram"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "V. Harikrishna"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202887,
+    "type": "Movie",
+    "title": "Village Rockstars",
+    "movieReference": "Village Rockstars",
+    "year": 2017,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Drama"
+    ],
+    "language": "Assamese",
+    "country": "India",
+    "actors": [
+      "Bhanita Das",
+      "Manabendra Das"
+    ],
+    "directors": [
+      "Rima Das"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Rima Das"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202888,
+    "type": "Movie",
+    "title": "October",
+    "movieReference": "October",
+    "year": 2018,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Varun Dhawan",
+      "Banita Sandhu"
+    ],
+    "directors": [
+      "Shoojit Sircar"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Shantanu Moitra"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202889,
+    "type": "Movie",
+    "title": "Manmarziyaan",
+    "movieReference": "Manmarziyaan",
+    "year": 2018,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Drama",
+      "Musical"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Abhishek Bachchan",
+      "Taapsee Pannu",
+      "Vicky Kaushal"
+    ],
+    "directors": [
+      "Anurag Kashyap"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Amit Trivedi"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202890,
+    "type": "Movie",
+    "title": "Mulk",
+    "movieReference": "Mulk",
+    "year": 2018,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Rishi Kapoor",
+      "Taapsee Pannu"
+    ],
+    "directors": [
+      "Anubhav Sinha"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Anurag Saikia"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202891,
+    "type": "Movie",
+    "title": "Mukkabaaz",
+    "movieReference": "Mukkabaaz",
+    "year": 2018,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Drama",
+      "Romance"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Vineet Kumar Singh",
+      "Zoya Hussain"
+    ],
+    "directors": [
+      "Anurag Kashyap"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Rachita Arora"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202892,
+    "type": "Movie",
+    "title": "Pariyerum Perumal",
+    "movieReference": "Pariyerum Perumal",
+    "year": 2018,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Kathir",
+      "Anandhi"
+    ],
+    "directors": [
+      "Mari Selvaraj"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Santhosh Narayanan"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202893,
+    "type": "Movie",
+    "title": "Vada Chennai",
+    "movieReference": "Vada Chennai",
+    "year": 2018,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Dhanush",
+      "Aishwarya Rajesh"
+    ],
+    "directors": [
+      "Vetrimaaran"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Santhosh Narayanan"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202894,
+    "type": "Movie",
+    "title": "Kaala",
+    "movieReference": "Kaala",
+    "year": 2018,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Rajinikanth",
+      "Huma Qureshi"
+    ],
+    "directors": [
+      "Pa. Ranjith"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Santhosh Narayanan"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202895,
+    "type": "Movie",
+    "title": "2.0",
+    "movieReference": "2.0",
+    "year": 2018,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Fantasy",
+      "Action"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Rajinikanth",
+      "Akshay Kumar",
+      "Amy Jackson"
+    ],
+    "directors": [
+      "S. Shankar"
+    ],
+    "producers": [
+      "Subaskaran"
+    ],
+    "musicComposers": [
+      "A.R. Rahman"
+    ],
+    "studio": "Lyca Productions"
+  },
+  {
+    "id": 202896,
+    "type": "Movie",
+    "title": "Rangasthalam",
+    "movieReference": "Rangasthalam",
+    "year": 2018,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Ram Charan",
+      "Samantha"
+    ],
+    "directors": [
+      "Sukumar"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Devi Sri Prasad"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202897,
+    "type": "Movie",
+    "title": "Bharat Ane Nenu",
+    "movieReference": "Bharat Ane Nenu",
+    "year": 2018,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Drama",
+      "Action"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Mahesh Babu",
+      "Kiara Advani"
+    ],
+    "directors": [
+      "Koratala Siva"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Devi Sri Prasad"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202898,
+    "type": "Movie",
+    "title": "Aravinda Sametha Veera Raghava",
+    "movieReference": "Aravinda Sametha Veera Raghava",
+    "year": 2018,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "N.T. Rama Rao Jr.",
+      "Pooja Hegde"
+    ],
+    "directors": [
+      "Trivikram Srinivas"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "S. Thaman"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202899,
+    "type": "Movie",
+    "title": "Goodachari",
+    "movieReference": "Goodachari",
+    "year": 2018,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Thriller",
+      "Action"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Adivi Sesh",
+      "Sobhita Dhulipala"
+    ],
+    "directors": [
+      "Sashi Kiran Tikka"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sricharan Pakala"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202900,
+    "type": "Movie",
+    "title": "Ee.Ma.Yau.",
+    "movieReference": "Ee.Ma.Yau.",
+    "year": 2018,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Chemban Vinod Jose",
+      "Vinayakan"
+    ],
+    "directors": [
+      "Lijo Jose Pellissery"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Prashant Pillai"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202901,
+    "type": "Movie",
+    "title": "Sudani from Nigeria",
+    "movieReference": "Sudani from Nigeria",
+    "year": 2018,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Soubin Shahir",
+      "Samuel Abiola Robinson"
+    ],
+    "directors": [
+      "Zakariya"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Rex Vijayan"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202902,
+    "type": "Movie",
+    "title": "Varathan",
+    "movieReference": "Varathan",
+    "year": 2018,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Thriller",
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Fahadh Faasil",
+      "Aishwarya Lekshmi"
+    ],
+    "directors": [
+      "Amal Neerad"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sushin Shyam"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202903,
+    "type": "Movie",
+    "title": "Joseph",
+    "movieReference": "Joseph",
+    "year": 2018,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Thriller",
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Joju George"
+    ],
+    "directors": [
+      "M. Padmakumar"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Ranjin Raj"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202904,
+    "type": "Movie",
+    "title": "Kesari",
+    "movieReference": "Kesari",
+    "year": 2019,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Akshay Kumar",
+      "Parineeti Chopra"
+    ],
+    "directors": [
+      "Anurag Singh"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Tanishk Bagchi"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202905,
+    "type": "Movie",
+    "title": "Badla",
+    "movieReference": "Badla",
+    "year": 2019,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Thriller"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Amitabh Bachchan",
+      "Taapsee Pannu"
+    ],
+    "directors": [
+      "Sujoy Ghosh"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Amaal Mallik"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202906,
+    "type": "Movie",
+    "title": "Manikarnika: The Queen of Jhansi",
+    "movieReference": "Manikarnika: The Queen of Jhansi",
+    "year": 2019,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Biography",
+      "Action"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Kangana Ranaut"
+    ],
+    "directors": [
+      "Krish",
+      "Kangana Ranaut"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Shankar-Ehsaan-Loy"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202907,
+    "type": "Movie",
+    "title": "Petta",
+    "movieReference": "Petta",
+    "year": 2019,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Rajinikanth",
+      "Simran"
+    ],
+    "directors": [
+      "Karthik Subbaraj"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Anirudh Ravichander"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202908,
+    "type": "Movie",
+    "title": "Viswasam",
+    "movieReference": "Viswasam",
+    "year": 2019,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Ajith Kumar",
+      "Nayanthara"
+    ],
+    "directors": [
+      "Siva"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "D. Imman"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202909,
+    "type": "Movie",
+    "title": "Bigil",
+    "movieReference": "Bigil",
+    "year": 2019,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Vijay",
+      "Nayanthara"
+    ],
+    "directors": [
+      "Atlee"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "A.R. Rahman"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202910,
+    "type": "Movie",
+    "title": "Maharshi",
+    "movieReference": "Maharshi",
+    "year": 2019,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Drama",
+      "Action"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Mahesh Babu",
+      "Pooja Hegde"
+    ],
+    "directors": [
+      "Vamshi Paidipally"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Devi Sri Prasad"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202911,
+    "type": "Movie",
+    "title": "Majili",
+    "movieReference": "Majili",
+    "year": 2019,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Romance",
+      "Drama"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Naga Chaitanya",
+      "Samantha"
+    ],
+    "directors": [
+      "Shiva Nirvana"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Gopi Sundar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202912,
+    "type": "Movie",
+    "title": "F2: Fun and Frustration",
+    "movieReference": "F2: Fun and Frustration",
+    "year": 2019,
+    "difficulty": "Lite",
+    "decade": "2010s",
+    "genre": [
+      "Comedy"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Venkatesh",
+      "Varun Tej"
+    ],
+    "directors": [
+      "Anil Ravipudi"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Devi Sri Prasad"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202913,
+    "type": "Movie",
+    "title": "Ismart Shankar",
+    "movieReference": "Ismart Shankar",
+    "year": 2019,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Ram Pothineni",
+      "Nidhhi Agerwal"
+    ],
+    "directors": [
+      "Puri Jagannadh"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Mani Sharma"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202914,
+    "type": "Movie",
+    "title": "Oh! Baby",
+    "movieReference": "Oh! Baby",
+    "year": 2019,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Comedy",
+      "Fantasy"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Samantha",
+      "Naga Shaurya"
+    ],
+    "directors": [
+      "B.V. Nandini Reddy"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Mickey J. Meyer"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202915,
+    "type": "Movie",
+    "title": "Agent Sai Srinivasa Athreya",
+    "movieReference": "Agent Sai Srinivasa Athreya",
+    "year": 2019,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Thriller",
+      "Comedy"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Naveen Polishetty"
+    ],
+    "directors": [
+      "Swaroop R.S.J."
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Mark K. Robin"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202916,
+    "type": "Movie",
+    "title": "Uyare",
+    "movieReference": "Uyare",
+    "year": 2019,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Parvathy Thiruvothu",
+      "Tovino Thomas"
+    ],
+    "directors": [
+      "Manu Ashokan"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Gopi Sundar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202917,
+    "type": "Movie",
+    "title": "Android Kunjappan Version 5.25",
+    "movieReference": "Android Kunjappan Version 5.25",
+    "year": 2019,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Comedy",
+      "Fantasy"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Suraj Venjaramoodu",
+      "Soubin Shahir"
+    ],
+    "directors": [
+      "Ratheesh Balakrishna Poduval"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Bijibal"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202918,
+    "type": "Movie",
+    "title": "Virus",
+    "movieReference": "Virus",
+    "year": 2019,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Thriller",
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Kunchacko Boban",
+      "Tovino Thomas",
+      "Parvathy Thiruvothu"
+    ],
+    "directors": [
+      "Aashiq Abu"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sushin Shyam"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202919,
+    "type": "Movie",
+    "title": "Unda",
+    "movieReference": "Unda",
+    "year": 2019,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Mammootty"
+    ],
+    "directors": [
+      "Khalid Rahman"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Prashant Pillai"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202920,
+    "type": "Movie",
+    "title": "Helen",
+    "movieReference": "Helen",
+    "year": 2019,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Thriller",
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Anna Ben"
+    ],
+    "directors": [
+      "Mathukutty Xavier"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Shaan Rahman"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202921,
+    "type": "Movie",
+    "title": "Driving License",
+    "movieReference": "Driving License",
+    "year": 2019,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Prithviraj Sukumaran",
+      "Suraj Venjaramoodu"
+    ],
+    "directors": [
+      "Lal Jr."
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Yakzan Gary Pereira",
+      "Neha Nair"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202922,
+    "type": "Movie",
+    "title": "Avane Srimannarayana",
+    "movieReference": "Avane Srimannarayana",
+    "year": 2019,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Action",
+      "Comedy",
+      "Fantasy"
+    ],
+    "language": "Kannada",
+    "country": "India",
+    "actors": [
+      "Rakshit Shetty",
+      "Shanvi Srivastava"
+    ],
+    "directors": [
+      "Sachin Ravi"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Charan Raj"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202923,
+    "type": "Movie",
+    "title": "Kavaludaari",
+    "movieReference": "Kavaludaari",
+    "year": 2019,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Thriller"
+    ],
+    "language": "Kannada",
+    "country": "India",
+    "actors": [
+      "Rishi",
+      "Anant Nag"
+    ],
+    "directors": [
+      "Hemanth M. Rao"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Charan Raj"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202924,
+    "type": "Movie",
+    "title": "Bell Bottom",
+    "movieReference": "Bell Bottom",
+    "year": 2019,
+    "difficulty": "Medium",
+    "decade": "2010s",
+    "genre": [
+      "Comedy",
+      "Thriller"
+    ],
+    "language": "Kannada",
+    "country": "India",
+    "actors": [
+      "Rishab Shetty",
+      "Hariprriya"
+    ],
+    "directors": [
+      "Jayatheertha"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Ajaneesh Loknath"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202925,
+    "type": "Movie",
+    "title": "Gumnaami",
+    "movieReference": "Gumnaami",
+    "year": 2019,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Thriller",
+      "Drama"
+    ],
+    "language": "Bengali",
+    "country": "India",
+    "actors": [
+      "Prosenjit Chatterjee",
+      "Anirban Bhattacharya"
+    ],
+    "directors": [
+      "Srijit Mukherji"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Indraadip Dasgupta"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202926,
+    "type": "Movie",
+    "title": "Hellaro",
+    "movieReference": "Hellaro",
+    "year": 2019,
+    "difficulty": "Cinephile",
+    "decade": "2010s",
+    "genre": [
+      "Drama",
+      "Musical"
+    ],
+    "language": "Gujarati",
+    "country": "India",
+    "actors": [
+      "Shraddha Dangar",
+      "Jayesh More"
+    ],
+    "directors": [
+      "Abhishek Shah"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Mehul Surti"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202927,
+    "type": "Movie",
+    "title": "Angrezi Medium",
+    "movieReference": "Angrezi Medium",
+    "year": 2020,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Irrfan Khan",
+      "Radhika Madan",
+      "Kareena Kapoor"
+    ],
+    "directors": [
+      "Homi Adajania"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sachin-Jigar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202928,
+    "type": "Movie",
+    "title": "Ludo",
+    "movieReference": "Ludo",
+    "year": 2020,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Comedy",
+      "Thriller",
+      "Romance"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Abhishek Bachchan",
+      "Rajkummar Rao",
+      "Pankaj Tripathi"
+    ],
+    "directors": [
+      "Anurag Basu"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Pritam"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202929,
+    "type": "Movie",
+    "title": "Raat Akeli Hai",
+    "movieReference": "Raat Akeli Hai",
+    "year": 2020,
+    "difficulty": "Cinephile",
+    "decade": "2020s–Present",
+    "genre": [
+      "Thriller",
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Nawazuddin Siddiqui",
+      "Radhika Apte"
+    ],
+    "directors": [
+      "Honey Trehan"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Snehaa Khanwalkar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202930,
+    "type": "Movie",
+    "title": "Darbar",
+    "movieReference": "Darbar",
+    "year": 2020,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Action",
+      "Thriller"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Rajinikanth",
+      "Nayanthara"
+    ],
+    "directors": [
+      "A.R. Murugadoss"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Anirudh Ravichander"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202931,
+    "type": "Movie",
+    "title": "Mookuthi Amman",
+    "movieReference": "Mookuthi Amman",
+    "year": 2020,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Comedy",
+      "Fantasy"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Nayanthara",
+      "R.J. Balaji"
+    ],
+    "directors": [
+      "R.J. Balaji",
+      "N.J. Saravanan"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Girishh Gopalakrishnan"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202932,
+    "type": "Movie",
+    "title": "Oh My Kadavule",
+    "movieReference": "Oh My Kadavule",
+    "year": 2020,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Romance",
+      "Comedy",
+      "Fantasy"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Ashok Selvan",
+      "Ritika Singh",
+      "Vani Bhojan"
+    ],
+    "directors": [
+      "Ashwath Marimuthu"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Leon James"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202933,
+    "type": "Movie",
+    "title": "Bheeshma",
+    "movieReference": "Bheeshma",
+    "year": 2020,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Comedy",
+      "Romance"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Nithiin",
+      "Rashmika Mandanna"
+    ],
+    "directors": [
+      "Venky Kudumula"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Mahati Swara Sagar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202934,
+    "type": "Movie",
+    "title": "Palasa 1978",
+    "movieReference": "Palasa 1978",
+    "year": 2020,
+    "difficulty": "Cinephile",
+    "decade": "2020s–Present",
+    "genre": [
+      "Drama",
+      "Action"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Rakshit Atluri",
+      "Nakshatra"
+    ],
+    "directors": [
+      "Karuna Kumar"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Raghu Kunche"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202935,
+    "type": "Movie",
+    "title": "Colour Photo",
+    "movieReference": "Colour Photo",
+    "year": 2020,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Romance",
+      "Drama"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Suhas",
+      "Chandini Chowdary"
+    ],
+    "directors": [
+      "Sandeep Raj"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Kaala Bhairava"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202936,
+    "type": "Movie",
+    "title": "HIT: The First Case",
+    "movieReference": "HIT: The First Case",
+    "year": 2020,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Thriller"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Vishwak Sen",
+      "Ruhani Sharma"
+    ],
+    "directors": [
+      "Sailesh Kolanu"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Vivek Sagar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202937,
+    "type": "Movie",
+    "title": "Kappela",
+    "movieReference": "Kappela",
+    "year": 2020,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Thriller",
+      "Romance"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Anna Ben",
+      "Roshan Mathew",
+      "Sreenath Bhasi"
+    ],
+    "directors": [
+      "Muhammad Musthafa"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sushin Shyam"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202938,
+    "type": "Movie",
+    "title": "Sufiyum Sujatayum",
+    "movieReference": "Sufiyum Sujatayum",
+    "year": 2020,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Romance",
+      "Musical",
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Aditi Rao Hydari",
+      "Jayasurya"
+    ],
+    "directors": [
+      "Naranipuzha Shanavas"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "M. Jayachandran"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202939,
+    "type": "Movie",
+    "title": "Dia",
+    "movieReference": "Dia",
+    "year": 2020,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Romance",
+      "Drama"
+    ],
+    "language": "Kannada",
+    "country": "India",
+    "actors": [
+      "Kushee Ravi",
+      "Dheekshith Shetty"
+    ],
+    "directors": [
+      "K.S. Ashoka"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "B. Ajaneesh Loknath"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202940,
+    "type": "Movie",
+    "title": "Love Mocktail",
+    "movieReference": "Love Mocktail",
+    "year": 2020,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Romance",
+      "Drama"
+    ],
+    "language": "Kannada",
+    "country": "India",
+    "actors": [
+      "Darling Krishna",
+      "Milana Nagaraj"
+    ],
+    "directors": [
+      "Darling Krishna"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Raghu Dixit"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202941,
+    "type": "Movie",
+    "title": "Sherni",
+    "movieReference": "Sherni",
+    "year": 2021,
+    "difficulty": "Cinephile",
+    "decade": "2020s–Present",
+    "genre": [
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Vidya Balan"
+    ],
+    "directors": [
+      "Amit V. Masurkar"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Benedict Taylor",
+      "Naren Chandavarkar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202942,
+    "type": "Movie",
+    "title": "Haseen Dillruba",
+    "movieReference": "Haseen Dillruba",
+    "year": 2021,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Thriller",
+      "Romance"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Taapsee Pannu",
+      "Vikrant Massey"
+    ],
+    "directors": [
+      "Vinil Mathew"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Amit Trivedi"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202943,
+    "type": "Movie",
+    "title": "Pagglait",
+    "movieReference": "Pagglait",
+    "year": 2021,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Sanya Malhotra",
+      "Sheeba Chaddha"
+    ],
+    "directors": [
+      "Umesh Bist"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Arijit Singh"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202944,
+    "type": "Movie",
+    "title": "Maanaadu",
+    "movieReference": "Maanaadu",
+    "year": 2021,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Fantasy",
+      "Action",
+      "Thriller"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Silambarasan",
+      "S.J. Suryah"
+    ],
+    "directors": [
+      "Venkat Prabhu"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Yuvan Shankar Raja"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202945,
+    "type": "Movie",
+    "title": "Kadaisi Vivasayi",
+    "movieReference": "Kadaisi Vivasayi",
+    "year": 2021,
+    "difficulty": "Cinephile",
+    "decade": "2020s–Present",
+    "genre": [
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Nallandi",
+      "Vijay Sethupathi"
+    ],
+    "directors": [
+      "M. Manikandan"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Santhosh Narayanan",
+      "Richard Harvey"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202946,
+    "type": "Movie",
+    "title": "Akhanda",
+    "movieReference": "Akhanda",
+    "year": 2021,
+    "difficulty": "Lite",
+    "decade": "2020s–Present",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Nandamuri Balakrishna",
+      "Pragya Jaiswal"
+    ],
+    "directors": [
+      "Boyapati Srinu"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "S. Thaman"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202947,
+    "type": "Movie",
+    "title": "Love Story",
+    "movieReference": "Love Story",
+    "year": 2021,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Romance",
+      "Drama"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Naga Chaitanya",
+      "Sai Pallavi"
+    ],
+    "directors": [
+      "Sekhar Kammula"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Pawan Ch"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202948,
+    "type": "Movie",
+    "title": "Jathi Ratnalu",
+    "movieReference": "Jathi Ratnalu",
+    "year": 2021,
+    "difficulty": "Lite",
+    "decade": "2020s–Present",
+    "genre": [
+      "Comedy"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Naveen Polishetty",
+      "Priyadarshi",
+      "Rahul Ramakrishna"
+    ],
+    "directors": [
+      "Anudeep K.V."
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Radhan"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202949,
+    "type": "Movie",
+    "title": "Shyam Singha Roy",
+    "movieReference": "Shyam Singha Roy",
+    "year": 2021,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Drama",
+      "Romance",
+      "Fantasy"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Nani",
+      "Sai Pallavi",
+      "Krithi Shetty"
+    ],
+    "directors": [
+      "Rahul Sankrityan"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Mickey J. Meyer"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202950,
+    "type": "Movie",
+    "title": "Joji",
+    "movieReference": "Joji",
+    "year": 2021,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Thriller",
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Fahadh Faasil"
+    ],
+    "directors": [
+      "Dileesh Pothan"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Justin Varghese"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202951,
+    "type": "Movie",
+    "title": "The Great Indian Kitchen",
+    "movieReference": "The Great Indian Kitchen",
+    "year": 2021,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Nimisha Sajayan",
+      "Suraj Venjaramoodu"
+    ],
+    "directors": [
+      "Jeo Baby"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sooraj S. Kurup",
+      "Mathews Pulickan"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202952,
+    "type": "Movie",
+    "title": "Malik",
+    "movieReference": "Malik",
+    "year": 2021,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Action",
+      "Drama",
+      "Thriller"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Fahadh Faasil",
+      "Nimisha Sajayan"
+    ],
+    "directors": [
+      "Mahesh Narayanan"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sushin Shyam"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202953,
+    "type": "Movie",
+    "title": "Chhello Show",
+    "movieReference": "Chhello Show",
+    "year": 2021,
+    "difficulty": "Cinephile",
+    "decade": "2020s–Present",
+    "genre": [
+      "Drama"
+    ],
+    "language": "Gujarati",
+    "country": "India",
+    "actors": [
+      "Bhavin Rabari"
+    ],
+    "directors": [
+      "Pan Nalin"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Rahul Koli"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202954,
+    "type": "Movie",
+    "title": "Darlings",
+    "movieReference": "Darlings",
+    "year": 2022,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Comedy",
+      "Drama",
+      "Thriller"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Alia Bhatt",
+      "Shefali Shah",
+      "Vijay Varma"
+    ],
+    "directors": [
+      "Jasmeet K. Reen"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Vishal Bhardwaj"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202955,
+    "type": "Movie",
+    "title": "Uunchai",
+    "movieReference": "Uunchai",
+    "year": 2022,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Amitabh Bachchan",
+      "Anupam Kher",
+      "Boman Irani"
+    ],
+    "directors": [
+      "Sooraj Barjatya"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Amit Trivedi"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202956,
+    "type": "Movie",
+    "title": "Rocketry: The Nambi Effect",
+    "movieReference": "Rocketry: The Nambi Effect",
+    "year": 2022,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Biography",
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "R. Madhavan",
+      "Simran"
+    ],
+    "directors": [
+      "R. Madhavan"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sam C.S."
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202957,
+    "type": "Movie",
+    "title": "Thiruchitrambalam",
+    "movieReference": "Thiruchitrambalam",
+    "year": 2022,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Romance",
+      "Comedy",
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Dhanush",
+      "Nithya Menen"
+    ],
+    "directors": [
+      "Mithran R. Jawahar"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Anirudh Ravichander"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202958,
+    "type": "Movie",
+    "title": "Don",
+    "movieReference": "Don",
+    "year": 2022,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Sivakarthikeyan",
+      "Priyanka Mohan"
+    ],
+    "directors": [
+      "Cibi Chakaravarthi"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Anirudh Ravichander"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202959,
+    "type": "Movie",
+    "title": "Bimbisara",
+    "movieReference": "Bimbisara",
+    "year": 2022,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Fantasy",
+      "Action"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Nandamuri Kalyan Ram",
+      "Catherine Tresa"
+    ],
+    "directors": [
+      "Vassishta"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "M.M. Keeravani"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202960,
+    "type": "Movie",
+    "title": "Karthikeya 2",
+    "movieReference": "Karthikeya 2",
+    "year": 2022,
+    "difficulty": "Lite",
+    "decade": "2020s–Present",
+    "genre": [
+      "Thriller",
+      "Fantasy",
+      "Action"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Nikhil Siddhartha",
+      "Anupama Parameswaran"
+    ],
+    "directors": [
+      "Chandoo Mondeti"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Kaala Bhairava"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202961,
+    "type": "Movie",
+    "title": "Major",
+    "movieReference": "Major",
+    "year": 2022,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Biography",
+      "Action",
+      "Drama"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Adivi Sesh",
+      "Sobhita Dhulipala"
+    ],
+    "directors": [
+      "Sashi Kiran Tikka"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sricharan Pakala"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202962,
+    "type": "Movie",
+    "title": "Sarkaru Vaari Paata",
+    "movieReference": "Sarkaru Vaari Paata",
+    "year": 2022,
+    "difficulty": "Lite",
+    "decade": "2020s–Present",
+    "genre": [
+      "Action",
+      "Comedy"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Mahesh Babu",
+      "Keerthy Suresh"
+    ],
+    "directors": [
+      "Parasuram"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "S. Thaman"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202963,
+    "type": "Movie",
+    "title": "Jana Gana Mana",
+    "movieReference": "Jana Gana Mana",
+    "year": 2022,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Thriller",
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Prithviraj Sukumaran",
+      "Suraj Venjaramoodu"
+    ],
+    "directors": [
+      "Dijo Jose Antony"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Jakes Bejoy"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202964,
+    "type": "Movie",
+    "title": "Nanpakal Nerathu Mayakkam",
+    "movieReference": "Nanpakal Nerathu Mayakkam",
+    "year": 2022,
+    "difficulty": "Cinephile",
+    "decade": "2020s–Present",
+    "genre": [
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Mammootty",
+      "Ramya Pandian"
+    ],
+    "directors": [
+      "Lijo Jose Pellissery"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Ilaiyaraaja"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202965,
+    "type": "Movie",
+    "title": "Thallumaala",
+    "movieReference": "Thallumaala",
+    "year": 2022,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Action",
+      "Comedy"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Tovino Thomas",
+      "Kalyani Priyadarshan"
+    ],
+    "directors": [
+      "Khalid Rahman"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Vishnu Vijay"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202966,
+    "type": "Movie",
+    "title": "Kaduva",
+    "movieReference": "Kaduva",
+    "year": 2022,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Prithviraj Sukumaran",
+      "Samyuktha Menon"
+    ],
+    "directors": [
+      "Shaji Kailas"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Jakes Bejoy"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202967,
+    "type": "Movie",
+    "title": "Jaya Jaya Jaya Jaya Hey",
+    "movieReference": "Jaya Jaya Jaya Jaya Hey",
+    "year": 2022,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Basil Joseph",
+      "Darshana Rajendran"
+    ],
+    "directors": [
+      "Vipin Das"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Ankit Menon"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202968,
+    "type": "Movie",
+    "title": "Vikrant Rona",
+    "movieReference": "Vikrant Rona",
+    "year": 2022,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Thriller",
+      "Fantasy",
+      "Action"
+    ],
+    "language": "Kannada",
+    "country": "India",
+    "actors": [
+      "Sudeep",
+      "Nirup Bhandari",
+      "Jacqueline Fernandez"
+    ],
+    "directors": [
+      "Anup Bhandari"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "B. Ajaneesh Loknath"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202969,
+    "type": "Movie",
+    "title": "The Kerala Story",
+    "movieReference": "The Kerala Story",
+    "year": 2023,
+    "difficulty": "Lite",
+    "decade": "2020s–Present",
+    "genre": [
+      "Drama",
+      "Thriller"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Adah Sharma",
+      "Yogita Bihani"
+    ],
+    "directors": [
+      "Sudipto Sen"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Bishakh Jyoti"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202970,
+    "type": "Movie",
+    "title": "Tu Jhoothi Main Makkaar",
+    "movieReference": "Tu Jhoothi Main Makkaar",
+    "year": 2023,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Romance",
+      "Comedy",
+      "Musical"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Ranbir Kapoor",
+      "Shraddha Kapoor"
+    ],
+    "directors": [
+      "Luv Ranjan"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Pritam"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202971,
+    "type": "Movie",
+    "title": "Sam Bahadur",
+    "movieReference": "Sam Bahadur",
+    "year": 2023,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Biography",
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Vicky Kaushal",
+      "Sanya Malhotra"
+    ],
+    "directors": [
+      "Meghna Gulzar"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Shankar-Ehsaan-Loy"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202972,
+    "type": "Movie",
+    "title": "Varisu",
+    "movieReference": "Varisu",
+    "year": 2023,
+    "difficulty": "Lite",
+    "decade": "2020s–Present",
+    "genre": [
+      "Drama",
+      "Action"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Vijay",
+      "Rashmika Mandanna"
+    ],
+    "directors": [
+      "Vamshi Paidipally"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "S. Thaman"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202973,
+    "type": "Movie",
+    "title": "Thunivu",
+    "movieReference": "Thunivu",
+    "year": 2023,
+    "difficulty": "Lite",
+    "decade": "2020s–Present",
+    "genre": [
+      "Action",
+      "Thriller"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Ajith Kumar",
+      "Manju Warrier"
+    ],
+    "directors": [
+      "H. Vinoth"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Ghibran"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202974,
+    "type": "Movie",
+    "title": "Good Night",
+    "movieReference": "Good Night",
+    "year": 2023,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Manikandan",
+      "Meetha Raghunath"
+    ],
+    "directors": [
+      "Vinayak Chandrasekaran"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sean Roldan"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202975,
+    "type": "Movie",
+    "title": "Mark Antony",
+    "movieReference": "Mark Antony",
+    "year": 2023,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Fantasy",
+      "Action",
+      "Comedy"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Vishal",
+      "S.J. Suryah"
+    ],
+    "directors": [
+      "Adhik Ravichandran"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "G.V. Prakash Kumar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202976,
+    "type": "Movie",
+    "title": "Parking",
+    "movieReference": "Parking",
+    "year": 2023,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Drama",
+      "Thriller"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Harish Kalyan",
+      "M.S. Bhaskar"
+    ],
+    "directors": [
+      "Ramkumar Balakrishnan"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sam C.S."
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202977,
+    "type": "Movie",
+    "title": "Maaveeran",
+    "movieReference": "Maaveeran",
+    "year": 2023,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Action",
+      "Fantasy",
+      "Comedy"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Sivakarthikeyan",
+      "Aditi Shankar"
+    ],
+    "directors": [
+      "Madonne Ashwin"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Bharath Sankar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202978,
+    "type": "Movie",
+    "title": "Waltair Veerayya",
+    "movieReference": "Waltair Veerayya",
+    "year": 2023,
+    "difficulty": "Lite",
+    "decade": "2020s–Present",
+    "genre": [
+      "Action",
+      "Comedy"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Chiranjeevi",
+      "Ravi Teja"
+    ],
+    "directors": [
+      "Bobby Kolli"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Devi Sri Prasad"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202979,
+    "type": "Movie",
+    "title": "Veera Simha Reddy",
+    "movieReference": "Veera Simha Reddy",
+    "year": 2023,
+    "difficulty": "Lite",
+    "decade": "2020s–Present",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Nandamuri Balakrishna",
+      "Shruti Haasan"
+    ],
+    "directors": [
+      "Gopichand Malineni"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "S. Thaman"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202980,
+    "type": "Movie",
+    "title": "Baby",
+    "movieReference": "Baby",
+    "year": 2023,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Romance",
+      "Drama"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Anand Deverakonda",
+      "Vaishnavi Chaitanya",
+      "Viraj Ashwin"
+    ],
+    "directors": [
+      "Sai Rajesh"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Vijai Bulganin"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202981,
+    "type": "Movie",
+    "title": "Hi Nanna",
+    "movieReference": "Hi Nanna",
+    "year": 2023,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Drama",
+      "Romance"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Nani",
+      "Mrunal Thakur"
+    ],
+    "directors": [
+      "Shouryuv"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Hesham Abdul Wahab"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202982,
+    "type": "Movie",
+    "title": "Balagam",
+    "movieReference": "Balagam",
+    "year": 2023,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Drama",
+      "Comedy"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Priyadarshi",
+      "Kavya Kalyanram"
+    ],
+    "directors": [
+      "Venu Yeldandi"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Bheems Ceciroleo"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202983,
+    "type": "Movie",
+    "title": "Romancham",
+    "movieReference": "Romancham",
+    "year": 2023,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Horror",
+      "Comedy"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Soubin Shahir",
+      "Arjun Ashokan"
+    ],
+    "directors": [
+      "Jithu Madhavan"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sushin Shyam"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202984,
+    "type": "Movie",
+    "title": "Neru",
+    "movieReference": "Neru",
+    "year": 2023,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Thriller",
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Mohanlal",
+      "Priyamani"
+    ],
+    "directors": [
+      "Jeethu Joseph"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Vishnu Shyam"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202985,
+    "type": "Movie",
+    "title": "Iratta",
+    "movieReference": "Iratta",
+    "year": 2023,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Thriller",
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Joju George"
+    ],
+    "directors": [
+      "Rohit M.G. Krishnan"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Jakes Bejoy"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202986,
+    "type": "Movie",
+    "title": "Aattam",
+    "movieReference": "Aattam",
+    "year": 2023,
+    "difficulty": "Cinephile",
+    "decade": "2020s–Present",
+    "genre": [
+      "Drama",
+      "Thriller"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Vinay Forrt",
+      "Kalabhavan Shajon"
+    ],
+    "directors": [
+      "Anand Ekarshi"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Basil C.J."
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202987,
+    "type": "Movie",
+    "title": "Kannur Squad",
+    "movieReference": "Kannur Squad",
+    "year": 2023,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Thriller",
+      "Action"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Mammootty"
+    ],
+    "directors": [
+      "Roby Varghese Raj"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sushin Shyam"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202988,
+    "type": "Movie",
+    "title": "Kaatera",
+    "movieReference": "Kaatera",
+    "year": 2023,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Kannada",
+    "country": "India",
+    "actors": [
+      "Darshan",
+      "Aradhana Ram"
+    ],
+    "directors": [
+      "Tharun Sudhir"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "V. Harikrishna"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202989,
+    "type": "Movie",
+    "title": "Toby",
+    "movieReference": "Toby",
+    "year": 2023,
+    "difficulty": "Cinephile",
+    "decade": "2020s–Present",
+    "genre": [
+      "Thriller",
+      "Action"
+    ],
+    "language": "Kannada",
+    "country": "India",
+    "actors": [
+      "Raj B. Shetty"
+    ],
+    "directors": [
+      "Basil Alchalakkal"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Midhun Mukundan"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202990,
+    "type": "Movie",
+    "title": "Sapta Sagaradaache Ello – Side B",
+    "movieReference": "Sapta Sagaradaache Ello – Side B",
+    "year": 2023,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Romance",
+      "Drama"
+    ],
+    "language": "Kannada",
+    "country": "India",
+    "actors": [
+      "Rakshit Shetty",
+      "Rukmini Vasanth"
+    ],
+    "directors": [
+      "Hemanth M. Rao"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Charan Raj"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202991,
+    "type": "Movie",
+    "title": "Ved",
+    "movieReference": "Ved",
+    "year": 2023,
+    "difficulty": "Lite",
+    "decade": "2020s–Present",
+    "genre": [
+      "Romance",
+      "Drama"
+    ],
+    "language": "Marathi",
+    "country": "India",
+    "actors": [
+      "Riteish Deshmukh",
+      "Genelia D'Souza"
+    ],
+    "directors": [
+      "Riteish Deshmukh"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Ajay-Atul"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202992,
+    "type": "Movie",
+    "title": "Maidaan",
+    "movieReference": "Maidaan",
+    "year": 2024,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Biography",
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Ajay Devgn",
+      "Priyamani"
+    ],
+    "directors": [
+      "Amit Sharma"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "A.R. Rahman"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202993,
+    "type": "Movie",
+    "title": "Shaitaan",
+    "movieReference": "Shaitaan",
+    "year": 2024,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Horror",
+      "Thriller"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Ajay Devgn",
+      "R. Madhavan",
+      "Jyothika"
+    ],
+    "directors": [
+      "Vikas Bahl"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Amit Trivedi"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202994,
+    "type": "Movie",
+    "title": "Kill",
+    "movieReference": "Kill",
+    "year": 2024,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Action",
+      "Thriller"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Lakshya",
+      "Raghav Juyal"
+    ],
+    "directors": [
+      "Nikhil Nagesh Bhat"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Ketan Sodha",
+      "Shashwat Sachdev",
+      "Vikram Montrose",
+      "Haroon-Gavin"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202995,
+    "type": "Movie",
+    "title": "Merry Christmas",
+    "movieReference": "Merry Christmas",
+    "year": 2024,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Thriller",
+      "Romance"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Vijay Sethupathi",
+      "Katrina Kaif"
+    ],
+    "directors": [
+      "Sriram Raghavan"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Pritam"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202996,
+    "type": "Movie",
+    "title": "Srikanth",
+    "movieReference": "Srikanth",
+    "year": 2024,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Biography",
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Rajkummar Rao"
+    ],
+    "directors": [
+      "Tushar Hiranandani"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Tanishk Bagchi"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202997,
+    "type": "Movie",
+    "title": "Raayan",
+    "movieReference": "Raayan",
+    "year": 2024,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Dhanush",
+      "S.J. Suryah"
+    ],
+    "directors": [
+      "Dhanush"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "A.R. Rahman"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202998,
+    "type": "Movie",
+    "title": "Indian 2",
+    "movieReference": "Indian 2",
+    "year": 2024,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Kamal Haasan",
+      "Siddharth"
+    ],
+    "directors": [
+      "S. Shankar"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Anirudh Ravichander"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 202999,
+    "type": "Movie",
+    "title": "Captain Miller",
+    "movieReference": "Captain Miller",
+    "year": 2024,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Dhanush",
+      "Shiva Rajkumar"
+    ],
+    "directors": [
+      "Arun Matheswaran"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "G.V. Prakash Kumar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203000,
+    "type": "Movie",
+    "title": "Meiyazhagan",
+    "movieReference": "Meiyazhagan",
+    "year": 2024,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Karthi",
+      "Arvind Swamy"
+    ],
+    "directors": [
+      "C. Prem Kumar"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Govind Vasantha"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203001,
+    "type": "Movie",
+    "title": "Vaazhai",
+    "movieReference": "Vaazhai",
+    "year": 2024,
+    "difficulty": "Cinephile",
+    "decade": "2020s–Present",
+    "genre": [
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Nikhila Vimal"
+    ],
+    "directors": [
+      "Mari Selvaraj"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Santhosh Narayanan",
+      "Dhibu Ninan Thomas"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203002,
+    "type": "Movie",
+    "title": "Garudan",
+    "movieReference": "Garudan",
+    "year": 2024,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Soori",
+      "M. Sasikumar",
+      "Unni Mukundan"
+    ],
+    "directors": [
+      "R.S. Durai Senthilkumar"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Yuvan Shankar Raja"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203003,
+    "type": "Movie",
+    "title": "Kanguva",
+    "movieReference": "Kanguva",
+    "year": 2024,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Action",
+      "Fantasy"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Suriya",
+      "Bobby Deol"
+    ],
+    "directors": [
+      "Siva"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Devi Sri Prasad"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203004,
+    "type": "Movie",
+    "title": "Viduthalai Part 2",
+    "movieReference": "Viduthalai Part 2",
+    "year": 2024,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Drama",
+      "Thriller"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Vijay Sethupathi",
+      "Manju Warrier"
+    ],
+    "directors": [
+      "Vetrimaaran"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Ilaiyaraaja"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203005,
+    "type": "Movie",
+    "title": "Lubber Pandhu",
+    "movieReference": "Lubber Pandhu",
+    "year": 2024,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Drama",
+      "Comedy"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Harish Kalyan",
+      "Attakathi Dinesh"
+    ],
+    "directors": [
+      "Tamizharasan Pachamuthu"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sean Roldan"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203006,
+    "type": "Movie",
+    "title": "Guntur Kaaram",
+    "movieReference": "Guntur Kaaram",
+    "year": 2024,
+    "difficulty": "Lite",
+    "decade": "2020s–Present",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Mahesh Babu",
+      "Sreeleela"
+    ],
+    "directors": [
+      "Trivikram Srinivas"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "S. Thaman"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203007,
+    "type": "Movie",
+    "title": "Ajayante Randam Moshanam",
+    "movieReference": "Ajayante Randam Moshanam",
+    "year": 2024,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Fantasy",
+      "Action"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Tovino Thomas",
+      "Krithi Shetty"
+    ],
+    "directors": [
+      "Jithin Lal"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Dhibu Ninan Thomas"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203008,
+    "type": "Movie",
+    "title": "Kishkindha Kaandam",
+    "movieReference": "Kishkindha Kaandam",
+    "year": 2024,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Thriller",
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Asif Ali",
+      "Aparna Balamurali"
+    ],
+    "directors": [
+      "Dinjith Ayyathan"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Mujeeb Majeed"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203009,
+    "type": "Movie",
+    "title": "Ullozhukku",
+    "movieReference": "Ullozhukku",
+    "year": 2024,
+    "difficulty": "Cinephile",
+    "decade": "2020s–Present",
+    "genre": [
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Urvashi",
+      "Parvathy Thiruvothu"
+    ],
+    "directors": [
+      "Christo Tomy"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sushin Shyam"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203010,
+    "type": "Movie",
+    "title": "Marco",
+    "movieReference": "Marco",
+    "year": 2024,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Action",
+      "Thriller"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Unni Mukundan"
+    ],
+    "directors": [
+      "Haneef Adeni"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Ravi Basrur"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203011,
+    "type": "Movie",
+    "title": "All We Imagine as Light",
+    "movieReference": "All We Imagine as Light",
+    "year": 2024,
+    "difficulty": "Cinephile",
+    "decade": "2020s–Present",
+    "genre": [
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Kani Kusruti",
+      "Divya Prabha"
+    ],
+    "directors": [
+      "Payal Kapadia"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Topshe"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203012,
+    "type": "Movie",
+    "title": "Max",
+    "movieReference": "Max",
+    "year": 2024,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Action",
+      "Thriller"
+    ],
+    "language": "Kannada",
+    "country": "India",
+    "actors": [
+      "Sudeep"
+    ],
+    "directors": [
+      "Vijay Kartikeyaa"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "B. Ajaneesh Loknath"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203013,
+    "type": "Movie",
+    "title": "Sky Force",
+    "movieReference": "Sky Force",
+    "year": 2025,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Akshay Kumar",
+      "Veer Pahariya"
+    ],
+    "directors": [
+      "Sandeep Kewlani",
+      "Abhishek Anil Kapur"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Tanishk Bagchi"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203014,
+    "type": "Movie",
+    "title": "Emergency",
+    "movieReference": "Emergency",
+    "year": 2025,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Biography",
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Kangana Ranaut",
+      "Anupam Kher"
+    ],
+    "directors": [
+      "Kangana Ranaut"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "G.V. Prakash Kumar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203015,
+    "type": "Movie",
+    "title": "Metro... In Dino",
+    "movieReference": "Metro... In Dino",
+    "year": 2025,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Romance",
+      "Drama",
+      "Musical"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Aditya Roy Kapur",
+      "Sara Ali Khan",
+      "Pankaj Tripathi"
+    ],
+    "directors": [
+      "Anurag Basu"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Pritam"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203016,
+    "type": "Movie",
+    "title": "Kesari Chapter 2",
+    "movieReference": "Kesari Chapter 2",
+    "year": 2025,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Drama",
+      "Biography"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Akshay Kumar",
+      "R. Madhavan",
+      "Ananya Panday"
+    ],
+    "directors": [
+      "Karan Singh Tyagi"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Shashwat Sachdev"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203017,
+    "type": "Movie",
+    "title": "Jaat",
+    "movieReference": "Jaat",
+    "year": 2025,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Action"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Sunny Deol",
+      "Randeep Hooda"
+    ],
+    "directors": [
+      "Gopichand Malineni"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "S. Thaman"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203018,
+    "type": "Movie",
+    "title": "Ek Deewane Ki Deewaniyat",
+    "movieReference": "Ek Deewane Ki Deewaniyat",
+    "year": 2025,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Romance",
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Harshvardhan Rane",
+      "Sonam Bajwa"
+    ],
+    "directors": [
+      "Milap Zaveri"
+    ],
+    "producers": [],
+    "musicComposers": [],
+    "studio": ""
+  },
+  {
+    "id": 203019,
+    "type": "Movie",
+    "title": "Mahavatar Narsimha",
+    "movieReference": "Mahavatar Narsimha",
+    "year": 2025,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Fantasy",
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [],
+    "directors": [
+      "Ashwin Kumar"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sam C.S."
+    ],
+    "studio": "Hombale Films"
+  },
+  {
+    "id": 203020,
+    "type": "Movie",
+    "title": "Superboys of Malegaon",
+    "movieReference": "Superboys of Malegaon",
+    "year": 2025,
+    "difficulty": "Cinephile",
+    "decade": "2020s–Present",
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "language": "Hindi",
+    "country": "India",
+    "actors": [
+      "Adarsh Gourav",
+      "Shashank Arora"
+    ],
+    "directors": [
+      "Reema Kagti"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sachin-Jigar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203021,
+    "type": "Movie",
+    "title": "Madha Gaja Raja",
+    "movieReference": "Madha Gaja Raja",
+    "year": 2025,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Comedy",
+      "Action"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Vishal",
+      "Santhanam"
+    ],
+    "directors": [
+      "Sundar C."
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Vijay Antony"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203022,
+    "type": "Movie",
+    "title": "Idly Kadai",
+    "movieReference": "Idly Kadai",
+    "year": 2025,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Drama"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Dhanush",
+      "Nithya Menen"
+    ],
+    "directors": [
+      "Dhanush"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "G.V. Prakash Kumar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203023,
+    "type": "Movie",
+    "title": "Bison Kaalamaadan",
+    "movieReference": "Bison Kaalamaadan",
+    "year": 2025,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Drama",
+      "Action"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Dhruv Vikram"
+    ],
+    "directors": [
+      "Mari Selvaraj"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Nivas K. Prasanna"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203024,
+    "type": "Movie",
+    "title": "Dude",
+    "movieReference": "Dude",
+    "year": 2025,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Comedy",
+      "Romance"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Pradeep Ranganathan",
+      "Mamitha Baiju"
+    ],
+    "directors": [
+      "Keerthiswaran"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sai Abhyankkar"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203025,
+    "type": "Movie",
+    "title": "Madharaasi",
+    "movieReference": "Madharaasi",
+    "year": 2025,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Action",
+      "Thriller"
+    ],
+    "language": "Tamil",
+    "country": "India",
+    "actors": [
+      "Sivakarthikeyan",
+      "Rukmini Vasanth"
+    ],
+    "directors": [
+      "A.R. Murugadoss"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Anirudh Ravichander"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203026,
+    "type": "Movie",
+    "title": "Daaku Maharaaj",
+    "movieReference": "Daaku Maharaaj",
+    "year": 2025,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Nandamuri Balakrishna",
+      "Bobby Deol"
+    ],
+    "directors": [
+      "Bobby Kolli"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "S. Thaman"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203027,
+    "type": "Movie",
+    "title": "Game Changer",
+    "movieReference": "Game Changer",
+    "year": 2025,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Ram Charan",
+      "Kiara Advani"
+    ],
+    "directors": [
+      "S. Shankar"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "S. Thaman"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203028,
+    "type": "Movie",
+    "title": "Court: State vs A Nobody",
+    "movieReference": "Court: State vs A Nobody",
+    "year": 2025,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Drama"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Priyadarshi",
+      "Harsh Roshan"
+    ],
+    "directors": [
+      "Ram Jagadeesh"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Vijai Bulganin"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203029,
+    "type": "Movie",
+    "title": "Mirai",
+    "movieReference": "Mirai",
+    "year": 2025,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Fantasy",
+      "Action"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Teja Sajja",
+      "Manoj Manchu"
+    ],
+    "directors": [
+      "Karthik Gattamneni"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Gowra Hari"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203030,
+    "type": "Movie",
+    "title": "Kingdom",
+    "movieReference": "Kingdom",
+    "year": 2025,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Action",
+      "Thriller"
+    ],
+    "language": "Telugu",
+    "country": "India",
+    "actors": [
+      "Vijay Deverakonda",
+      "Satyadev"
+    ],
+    "directors": [
+      "Gowtam Tinnanuri"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Anirudh Ravichander"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203031,
+    "type": "Movie",
+    "title": "Rekhachithram",
+    "movieReference": "Rekhachithram",
+    "year": 2025,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Thriller",
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Asif Ali",
+      "Anaswara Rajan"
+    ],
+    "directors": [
+      "Jofin T. Chacko"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Mujeeb Majeed"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203032,
+    "type": "Movie",
+    "title": "Officer on Duty",
+    "movieReference": "Officer on Duty",
+    "year": 2025,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Thriller",
+      "Action"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Kunchacko Boban",
+      "Priyamani"
+    ],
+    "directors": [
+      "Jithu Ashraf"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Christo Xavier"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203033,
+    "type": "Movie",
+    "title": "Narivetta",
+    "movieReference": "Narivetta",
+    "year": 2025,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Drama",
+      "Thriller"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Tovino Thomas",
+      "Suraj Venjaramoodu"
+    ],
+    "directors": [
+      "Anuraj Manohar"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Jakes Bejoy"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203034,
+    "type": "Movie",
+    "title": "Hridayapoorvam",
+    "movieReference": "Hridayapoorvam",
+    "year": 2025,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "language": "Malayalam",
+    "country": "India",
+    "actors": [
+      "Mohanlal",
+      "Malavika Mohanan"
+    ],
+    "directors": [
+      "Sathyan Anthikad"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Justin Prabhakaran"
+    ],
+    "studio": ""
+  },
+  {
+    "id": 203035,
+    "type": "Movie",
+    "title": "Su from So",
+    "movieReference": "Su from So",
+    "year": 2025,
+    "difficulty": "Medium",
+    "decade": "2020s–Present",
+    "genre": [
+      "Comedy",
+      "Horror"
+    ],
+    "language": "Kannada",
+    "country": "India",
+    "actors": [
+      "Shaneel Gautham",
+      "J.P. Thuminad"
+    ],
+    "directors": [
+      "J.P. Thuminad"
+    ],
+    "producers": [],
+    "musicComposers": [
+      "Sumedh K."
+    ],
+    "studio": ""
   }
 ]
