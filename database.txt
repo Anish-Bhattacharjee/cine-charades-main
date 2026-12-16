@@ -27045,7 +27045,7 @@
     "producers": ["Satyam Babu", "Sampath Kumar"],
     "musicComposers": ["M. M. Keeravani"],
     "studio": "Sri Lakshmi Narasimha Combines"
-  }
+  },
   {
     "id": 202700,
     "type": "Movie",
